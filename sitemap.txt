@@ -41,3 +41,17 @@ https://anselmoeller.github.io/paz-financeira/recursos/fr/
 https://anselmoeller.github.io/paz-financeira/recursos/de/
 https://anselmoeller.github.io/paz-financeira/recursos/id/
 https://anselmoeller.github.io/paz-financeira/recursos/it/
+https://anselmoeller.github.io/paz-financeira/manual/manual-pt.html
+https://anselmoeller.github.io/paz-financeira/manual/manual-pt.pdf
+https://anselmoeller.github.io/paz-financeira/manual/manual-en.html
+https://anselmoeller.github.io/paz-financeira/manual/manual-en.pdf
+https://anselmoeller.github.io/paz-financeira/manual/manual-es.html
+https://anselmoeller.github.io/paz-financeira/manual/manual-es.pdf
+https://anselmoeller.github.io/paz-financeira/manual/manual-fr.html
+https://anselmoeller.github.io/paz-financeira/manual/manual-fr.pdf
+https://anselmoeller.github.io/paz-financeira/manual/manual-de.html
+https://anselmoeller.github.io/paz-financeira/manual/manual-de.pdf
+https://anselmoeller.github.io/paz-financeira/manual/manual-id.html
+https://anselmoeller.github.io/paz-financeira/manual/manual-id.pdf
+https://anselmoeller.github.io/paz-financeira/manual/manual-it.html
+https://anselmoeller.github.io/paz-financeira/manual/manual-it.pdf
