@@ -1,0 +1,20 @@
+# Banco inicial de pautas
+
+São propostas editoriais, não publicações prontas ou aprovadas. Use dados fictícios e capturas reais conferidas. Valide a versão e a disponibilidade das ferramentas.
+
+| Tema | Gancho | Demonstração | CTA |
+|---|---|---|---|
+| Controle de gastos | Para onde vai seu dinheiro? | Registrar despesa e conferir o mês | Conheça o controle financeiro |
+| Contas e parcelas | Lembrou de todas as contas deste mês? | Cadastrar vencimento e parcela | Organize seus compromissos |
+| Planejar compras (Pro) | À vista ou parcelado? | Comparar cenários fictícios | Planeje antes de comprar |
+| Radar financeiro (Pro) | E se as despesas aumentarem? | Ver projeção com dados fictícios | Antecipe seu orçamento |
+| Diagnóstico (Pro) | Quanto da renda já está comprometido? | Conferir indicadores | Conheça seu orçamento |
+| Economia e assinaturas (Pro) | Você ainda usa todas as assinaturas? | Revisar custos recorrentes | Revise seus gastos |
+| Registro rápido (Pro) | Anote a despesa antes de esquecer | Registrar e revisar | Conheça o registro rápido |
+| Planejamento familiar (Pro) | Como dividir as contas da casa? | Simular contribuições | Planeje em família |
+| Importar extratos (Pro) | Organize lançamentos sem copiar tudo | Importar arquivo fictício e revisar | Conheça a importação |
+| Quitação de dívidas (Pro) | O que muda com um pagamento extra? | Simular cenários sem promessas | Compare as opções |
+| Sincronização (Pro) | Seu orçamento no celular e no PC | Demonstrar pareamento autorizado | Conheça Android e Windows |
+| Backups (Pro) | Como proteger seus registros? | Explicar backup e recuperação | Leia o manual |
+| Organização pessoal | Finanças e rotina no mesmo lugar | Mostrar tarefas e anotações | Conheça o Paz Financeira |
+| Manuais | Quer aprender a usar o app? | Mostrar o índice do manual | Acesse o guia gratuito |

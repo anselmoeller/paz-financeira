@@ -1,0 +1,399 @@
+{
+  "schema": 1,
+  "versao_documentada": "2.0.0",
+  "central": "https://anselmoeller.github.io/paz-financeira/marketing/",
+  "links": {
+    "site": "https://anselmoeller.github.io/paz-financeira/",
+    "catalogo": "https://anselmoeller.github.io/paz-financeira/recursos/",
+    "guia": "https://anselmoeller.github.io/paz-financeira/como-usar/",
+    "videos": "https://anselmoeller.github.io/paz-financeira/video/",
+    "privacidade": "https://anselmoeller.github.io/mymoney-privacidade/",
+    "google_play": "https://play.google.com/store/apps/details?id=com.anspro.mymoney.app",
+    "microsoft_store": "https://apps.microsoft.com/detail/9N6FN4RZTFW4",
+    "instagram": "https://www.instagram.com/pazfinanceiraapp/",
+    "tiktok": "https://www.tiktok.com/@pazfinanceiraapp",
+    "playlist": "https://www.youtube.com/playlist?list=PLD3mnl_crSwI"
+  },
+  "materiais": [
+    {
+      "categoria": "marca",
+      "nome": "Logotipo oficial",
+      "arquivo": "assets/logo.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/logo.png",
+      "bytes": 675489,
+      "sha256": "31d57faef4ee3661966a1f10788555d63dc005254de3f1364316ebd610f65186",
+      "observacao": ""
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "de-finance.png",
+      "arquivo": "assets/screenshots/de-finance.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/de-finance.png",
+      "bytes": 391271,
+      "sha256": "4527bbd345c40e02018067d24ce3ac4d23daa9316f2e16de0814647f88cb8f33",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "de-home.png",
+      "arquivo": "assets/screenshots/de-home.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/de-home.png",
+      "bytes": 379895,
+      "sha256": "7ae61ca904f0435958c4ed4ea68d3b5c7d78d1b1d2d17da3ad3ff1ffed97f56a",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "en-alert.png",
+      "arquivo": "assets/screenshots/en-alert.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/en-alert.png",
+      "bytes": 303051,
+      "sha256": "941dcc090df89cc18f75bcd34e5c3745e805761177c69e817fbaaca162700bb6",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "en-login.png",
+      "arquivo": "assets/screenshots/en-login.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/en-login.png",
+      "bytes": 365866,
+      "sha256": "944947c44ec91c726ca5609aa9966e5776dba559a2811116219c02b0a007ea98",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "es-access.png",
+      "arquivo": "assets/screenshots/es-access.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/es-access.png",
+      "bytes": 399180,
+      "sha256": "26f7d3abc76db897c8bf9bca74a657d3d2e349959ec531737ddf6a74a3cf9092",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "es-home.png",
+      "arquivo": "assets/screenshots/es-home.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/es-home.png",
+      "bytes": 369450,
+      "sha256": "25e261c48c3c9c0462e30ea0a05621c58274a626e505346bf11fd86f92cd68f3",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "fr-chart.png",
+      "arquivo": "assets/screenshots/fr-chart.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/fr-chart.png",
+      "bytes": 447893,
+      "sha256": "aa91b3de749a5cfda1e260de5b7fb9d672fd9351a3aacf4758a57262cccfdc7f",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "fr-home.png",
+      "arquivo": "assets/screenshots/fr-home.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/fr-home.png",
+      "bytes": 379662,
+      "sha256": "079aec8a63e566aa8291009e2c2dd947d4d28df81690b017483b637db432fd0e",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "id-expenses.png",
+      "arquivo": "assets/screenshots/id-expenses.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/id-expenses.png",
+      "bytes": 374570,
+      "sha256": "234d485f92703a0b2e13a771dab390fe14e0a8bfa35cb84922ee25ed4c28751e",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "id-home.png",
+      "arquivo": "assets/screenshots/id-home.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/id-home.png",
+      "bytes": 379181,
+      "sha256": "242ce2f09c754b21a439f46d42265ef4afcc10dbf2ca99038572181fb1932b4b",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "it-home.png",
+      "arquivo": "assets/screenshots/it-home.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/it-home.png",
+      "bytes": 371533,
+      "sha256": "94cfab71de37547fcef5b2bc80c868b44f223d40a3c0e64dbb5e80288418f09a",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "it-tasks.png",
+      "arquivo": "assets/screenshots/it-tasks.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/it-tasks.png",
+      "bytes": 374958,
+      "sha256": "8436903d6dca3e16891e18a8ce55470b99fd2227f4b88c252a81a5c839d8c61b",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "pt-chart.png",
+      "arquivo": "assets/screenshots/pt-chart.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/pt-chart.png",
+      "bytes": 359951,
+      "sha256": "fada3281b660238712aeb06f25bc53a9c8e4de90956d912e89f989c71a5f8dba",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "captura-publica",
+      "nome": "pt-home.png",
+      "arquivo": "assets/screenshots/pt-home.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/assets/screenshots/pt-home.png",
+      "bytes": 382505,
+      "sha256": "7036322bc954e66e5d9c16e97a73e083c133e79cd41456a0c012bbfae87aaf91",
+      "observacao": "Captura publicada no site. Versao da interface e dados de demonstracao a conferir."
+    },
+    {
+      "categoria": "marca",
+      "nome": "icone-free-512.png",
+      "arquivo": "marketing/marca/icone-free-512.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/marketing/marca/icone-free-512.png",
+      "bytes": 252749,
+      "sha256": "c42bc85123adfb3449de30a51073e12a3f82cc5360aa9e632e3e8322eeb6f5ad",
+      "observacao": "Icone original do projeto Android."
+    },
+    {
+      "categoria": "marca",
+      "nome": "icone-pro-512.png",
+      "arquivo": "marketing/marca/icone-pro-512.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/marketing/marca/icone-pro-512.png",
+      "bytes": 434486,
+      "sha256": "5eddb626985666e29520aa66f68da7aa4024be81007de0a562d8de6637addf0e",
+      "observacao": "Icone original do projeto Android."
+    },
+    {
+      "categoria": "marca",
+      "nome": "qr-google-play.png",
+      "arquivo": "marketing/marca/qr-google-play.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/marketing/marca/qr-google-play.png",
+      "bytes": 1008,
+      "sha256": "bdd9cf6c694565bff959bc5931834de2092a7423e14dafe4bb72bbbef7341ecb",
+      "observacao": "QR de acesso oficial, sem rastreamento."
+    },
+    {
+      "categoria": "marca",
+      "nome": "qr-microsoft-store.png",
+      "arquivo": "marketing/marca/qr-microsoft-store.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/marketing/marca/qr-microsoft-store.png",
+      "bytes": 830,
+      "sha256": "30b57dd48a980c3817b2ba7803723923be8d29598d754be67b6e030f730f56e6",
+      "observacao": "QR de acesso oficial, sem rastreamento."
+    },
+    {
+      "categoria": "marca",
+      "nome": "qr-site-oficial.png",
+      "arquivo": "marketing/marca/qr-site-oficial.png",
+      "url": "https://anselmoeller.github.io/paz-financeira/marketing/marca/qr-site-oficial.png",
+      "bytes": 830,
+      "sha256": "c2d726f5ccea14d08ef969e02686b24b89ebe64fce9c937e2e7b6fbb09dfa7f4",
+      "observacao": "QR de acesso oficial, sem rastreamento."
+    }
+  ],
+  "manuais": [
+    {
+      "idioma": "Português",
+      "tipo": "HTML",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-pt.html",
+      "arquivo": "manual/manual-pt.html"
+    },
+    {
+      "idioma": "Português",
+      "tipo": "PDF",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-pt.pdf",
+      "arquivo": "manual/manual-pt.pdf"
+    },
+    {
+      "idioma": "English",
+      "tipo": "HTML",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-en.html",
+      "arquivo": "manual/manual-en.html"
+    },
+    {
+      "idioma": "English",
+      "tipo": "PDF",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-en.pdf",
+      "arquivo": "manual/manual-en.pdf"
+    },
+    {
+      "idioma": "Español",
+      "tipo": "HTML",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-es.html",
+      "arquivo": "manual/manual-es.html"
+    },
+    {
+      "idioma": "Español",
+      "tipo": "PDF",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-es.pdf",
+      "arquivo": "manual/manual-es.pdf"
+    },
+    {
+      "idioma": "Français",
+      "tipo": "HTML",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-fr.html",
+      "arquivo": "manual/manual-fr.html"
+    },
+    {
+      "idioma": "Français",
+      "tipo": "PDF",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-fr.pdf",
+      "arquivo": "manual/manual-fr.pdf"
+    },
+    {
+      "idioma": "Deutsch",
+      "tipo": "HTML",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-de.html",
+      "arquivo": "manual/manual-de.html"
+    },
+    {
+      "idioma": "Deutsch",
+      "tipo": "PDF",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-de.pdf",
+      "arquivo": "manual/manual-de.pdf"
+    },
+    {
+      "idioma": "Italiano",
+      "tipo": "HTML",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-it.html",
+      "arquivo": "manual/manual-it.html"
+    },
+    {
+      "idioma": "Italiano",
+      "tipo": "PDF",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-it.pdf",
+      "arquivo": "manual/manual-it.pdf"
+    },
+    {
+      "idioma": "Bahasa Indonesia",
+      "tipo": "HTML",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-id.html",
+      "arquivo": "manual/manual-id.html"
+    },
+    {
+      "idioma": "Bahasa Indonesia",
+      "tipo": "PDF",
+      "url": "https://anselmoeller.github.io/paz-financeira/manual/manual-id.pdf",
+      "arquivo": "manual/manual-id.pdf"
+    }
+  ],
+  "videos": [
+    {
+      "idioma": "pt",
+      "url": "https://www.youtube.com/shorts/KnAGbmE7hPM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "en",
+      "url": "https://www.youtube.com/shorts/xJO4xayDyMM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "es",
+      "url": "https://www.youtube.com/watch?v=2--VPW5j7UM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "fr",
+      "url": "https://www.youtube.com/watch?v=lPh9zlRj-gs",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "de",
+      "url": "https://www.youtube.com/shorts/zLJYuKwnq-g",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "it",
+      "url": "https://www.youtube.com/shorts/FG91jWAQinY",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "id",
+      "url": "https://www.youtube.com/shorts/e5kEow9shiM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "pt",
+      "url": "https://www.youtube.com/watch?v=x0YkcwZUD0Q",
+      "tipo": "tutorial",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    }
+  ],
+  "textos": [
+    {
+      "idioma": "Português",
+      "locale": "pt-BR",
+      "descricao": "https://anselmoeller.github.io/paz-financeira/marketing/textos/pt/descricao-completa.txt",
+      "palavras_chave": "https://anselmoeller.github.io/paz-financeira/marketing/textos/pt/palavras-chave.txt",
+      "novidades": "https://anselmoeller.github.io/paz-financeira/marketing/textos/pt/novidades.txt"
+    },
+    {
+      "idioma": "English",
+      "locale": "en-US",
+      "descricao": "https://anselmoeller.github.io/paz-financeira/marketing/textos/en/descricao-completa.txt",
+      "palavras_chave": "https://anselmoeller.github.io/paz-financeira/marketing/textos/en/palavras-chave.txt",
+      "novidades": "https://anselmoeller.github.io/paz-financeira/marketing/textos/en/novidades.txt"
+    },
+    {
+      "idioma": "Español",
+      "locale": "es-419",
+      "descricao": "https://anselmoeller.github.io/paz-financeira/marketing/textos/es/descricao-completa.txt",
+      "palavras_chave": "https://anselmoeller.github.io/paz-financeira/marketing/textos/es/palavras-chave.txt",
+      "novidades": "https://anselmoeller.github.io/paz-financeira/marketing/textos/es/novidades.txt"
+    },
+    {
+      "idioma": "Français",
+      "locale": "fr-FR",
+      "descricao": "https://anselmoeller.github.io/paz-financeira/marketing/textos/fr/descricao-completa.txt",
+      "palavras_chave": "https://anselmoeller.github.io/paz-financeira/marketing/textos/fr/palavras-chave.txt",
+      "novidades": "https://anselmoeller.github.io/paz-financeira/marketing/textos/fr/novidades.txt"
+    },
+    {
+      "idioma": "Deutsch",
+      "locale": "de-DE",
+      "descricao": "https://anselmoeller.github.io/paz-financeira/marketing/textos/de/descricao-completa.txt",
+      "palavras_chave": "https://anselmoeller.github.io/paz-financeira/marketing/textos/de/palavras-chave.txt",
+      "novidades": "https://anselmoeller.github.io/paz-financeira/marketing/textos/de/novidades.txt"
+    },
+    {
+      "idioma": "Italiano",
+      "locale": "it-IT",
+      "descricao": "https://anselmoeller.github.io/paz-financeira/marketing/textos/it/descricao-completa.txt",
+      "palavras_chave": "https://anselmoeller.github.io/paz-financeira/marketing/textos/it/palavras-chave.txt",
+      "novidades": "https://anselmoeller.github.io/paz-financeira/marketing/textos/it/novidades.txt"
+    },
+    {
+      "idioma": "Bahasa Indonesia",
+      "locale": "id",
+      "descricao": "https://anselmoeller.github.io/paz-financeira/marketing/textos/id/descricao-completa.txt",
+      "palavras_chave": "https://anselmoeller.github.io/paz-financeira/marketing/textos/id/palavras-chave.txt",
+      "novidades": "https://anselmoeller.github.io/paz-financeira/marketing/textos/id/novidades.txt"
+    }
+  ],
+  "base_comercial": "https://anselmoeller.github.io/paz-financeira/marketing/base-comercial.json",
+  "inventario_funcional": "https://anselmoeller.github.io/paz-financeira/marketing/inventario-funcional.json",
+  "guia_editorial": "https://anselmoeller.github.io/paz-financeira/marketing/orientacoes-editoriais.txt",
+  "pautas": "https://anselmoeller.github.io/paz-financeira/marketing/ideias-de-conteudo.txt",
+  "pendencias": "https://anselmoeller.github.io/paz-financeira/marketing/materiais-pendentes.txt"
+}

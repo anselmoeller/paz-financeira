@@ -1,0 +1,20 @@
+# Guia editorial — Paz Financeira
+
+Base documentada: 2.0.0. Confirme a disponibilidade nas lojas antes de anunciar lançamento, preço ou versão instalada.
+
+## Identidade e materiais
+- Use o logotipo original do site, os ícones oficiais e a cor verde de referência #216C36. Não altere a marca.
+- Use capturas reais e somente com dados fictícios de demonstração. As capturas já existentes podem ser anteriores à versão 2.0.0: confira antes de usar.
+- Os QR Codes deste kit apontam diretamente para as lojas e para o site. Não use QR de doação como link de instalação.
+- Vídeos do YouTube são referências. Use originais fornecidos pelo proprietário ou meios autorizados para edição; não assuma direitos sobre trilhas de terceiros.
+
+## Conteúdo e distribuição
+- Público inicial: Brasil; português brasileiro. Instagram e TikTok: @pazfinanceiraapp.
+- Vídeos verticais 1080 × 1920; carrosséis 1080 × 1350. Legendas legíveis, área segura para elementos da interface e texto alternativo quando disponível.
+- Apresente um problema real, uma ação prática e um benefício verificável; finalize com convite para conhecer o app.
+- Divulgue igualmente Android e Windows. Link na bio: site oficial. Não prometa enriquecimento, lucro ou segurança absoluta.
+- Diferencie Free e Pro. Consulte o manual da plataforma para funções, limites e permissões. Não invente preço, avaliações ou métricas.
+- Conteúdo orgânico, sem gastos. Observe políticas de publicidade e identificação de mídia sintética.
+
+## Processo
+Use o inventário funcional e o catálogo de materiais para montar campanhas. Revise o histórico para não repetir conteúdos. Prepare os arquivos finais, legendas por rede e calendário; a publicação exige aprovação consolidada do responsável. Confirme o resultado de cada envio antes de tentar novamente. Este guia público não concede credenciais nem autorização técnica de acesso a contas.

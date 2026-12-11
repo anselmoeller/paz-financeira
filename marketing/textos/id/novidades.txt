@@ -1,0 +1,4 @@
+Paz Financeira 2.0 memperluas perencanaan keuangan.
+• Alat Pro baru: rencana belanja, radar dan evaluasi keuangan, penghematan dan langganan, pencatatan cepat, anggaran keluarga, impor mutasi rekening, serta pelunasan utang.
+• Peringatan dini dan pemeriksaan transaksi.
+• Peningkatan sinkronisasi lokal, cadangan, PDF, pengingat, dan keamanan.

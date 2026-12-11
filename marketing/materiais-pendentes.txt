@@ -1,0 +1,14 @@
+# Inventário de materiais a complementar
+
+Não há capturas novas das ferramentas nem vídeos originais neste pacote. Use as imagens públicas existentes somente após verificar que não contêm dados pessoais e que a interface corresponde ao conteúdo.
+
+## Capturas reais (Android e Windows)
+Para cada plataforma, registre as oito ferramentas Pro, o menu principal, controle financeiro, renda, poupança, tarefas, anotações, recibos, backups, sincronização e configurações. Use um banco fictício, sem nomes reais, PINs, códigos de pareamento, e-mails, chaves ou extratos pessoais.
+
+Sugestão de nomes: `android-pt-planejar-compras.png`, `windows-pt-planejar-compras.png`. PNG original sem molduras, sem recortar informações essenciais; capturas verticais do celular em resolução nativa e capturas do Windows em resolução legível. Registre versão, plataforma, idioma e data em uma ficha de acompanhamento.
+
+## Vídeos originais
+MP4, preferencialmente H.264/AAC, sem marca-d'água de redes sociais, com áudio e trilha licenciados. Para vídeos verticais, 1080 × 1920. Informe idioma, versão da interface e direitos de uso. Arquivos grandes devem permanecer em armazenamento autorizado separado, não em Git por padrão.
+
+## Como acrescentar no futuro
+O responsável pode publicar materiais aprovados em `marketing/materiais/` no repositório oficial. O atualizador preserva essa pasta e indexa arquivos PNG/JPG/WebP/MP4 com nomes simples e tamanho de até 25 MiB; não busca arquivos em seu computador. Depois de adicionar novos materiais ao GitHub, execute o atualizador novamente para reconstruir o catálogo. A existência de um arquivo não comprova sua versão, conteúdo ou direitos de uso: confira antes de publicar nas redes sociais.

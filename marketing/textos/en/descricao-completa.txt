@@ -1,0 +1,29 @@
+Know where your money goes, stay on top of bills and plan your next month with greater clarity. Paz Financeira brings personal finance, expense tracking, income management and everyday organization together in one app. Build a budget around your own records and make more informed financial decisions.
+
+TRACK YOUR MONEY
+• Record salary, income, expenses, bills, installment payments and recurring charges.
+• View paid and outstanding amounts and your estimated monthly balance.
+• Manage income sources and record when payments arrive.
+• Plan upcoming months and keep separate records by country and currency.
+• Set reminders, organize to-do lists and save personal notes.
+
+EIGHT FINANCIAL PLANNING TOOLS WITH PRO
+• Purchase planner: compare upfront and installment payments and see how a purchase could affect your budget.
+• Financial radar: estimate income and expenses up to 12 months ahead and identify potential shortfalls.
+• Budget checkup: review committed income, overdue bills and changes in spending.
+• Savings and subscriptions: review recurring costs, increases and possible duplicate charges.
+• Quick entry: enter an expense or income by text or voice and review the details before saving.
+• Family budgeting: plan income, shared expenses, proportional contributions and goals for 2 to 10 members. Share a protected, read-only summary.
+• Statement import: review entries from OFX, QFX, CSV and compatible Excel (.xlsx) files, check potential duplicates and reconcile records before saving.
+• Debt payoff: compare estimated repayment periods and interest with different payments and extra contributions.
+
+MORE FOR YOUR EVERYDAY LIFE
+Pro also includes financial charts, forecasts, savings goals, simple receipts and a personal journal. Voice and scanning features depend on device capabilities and permissions.
+
+PHONE AND PC
+With Pro on both devices, sync compatible records between Android and Windows over your local network, without relying on cloud storage for synchronization. The Windows version is distributed separately.
+
+PRIVACY AND BACKUPS
+Choose PIN access and biometric authentication on compatible devices. Pro lets you create encrypted backups. Keep the original PIN or recovery code somewhere safe. Audio recordings can be exported separately. The free version allows one backup restore per installation; a backup does not transfer the Pro license.
+
+Start with free organization tools and explore Pro features when you need them. Choose from seven languages and select your country and currency. The app does not perform banking transactions or require bank credentials for statement file imports. Forecasts and simulations are estimates based on your entries, not guarantees or a substitute for professional advice.

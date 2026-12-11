@@ -1,0 +1,201 @@
+{
+  "versao_documentada": "2.0.0",
+  "publicacao_nas_lojas": "verificar antes de anunciar a disponibilidade",
+  "links": {
+    "site": "https://anselmoeller.github.io/paz-financeira/",
+    "catalogo": "https://anselmoeller.github.io/paz-financeira/recursos/",
+    "guia": "https://anselmoeller.github.io/paz-financeira/como-usar/",
+    "videos": "https://anselmoeller.github.io/paz-financeira/video/",
+    "privacidade": "https://anselmoeller.github.io/mymoney-privacidade/",
+    "google_play": "https://play.google.com/store/apps/details?id=com.anspro.mymoney.app",
+    "microsoft_store": "https://apps.microsoft.com/detail/9N6FN4RZTFW4",
+    "instagram": "https://www.instagram.com/pazfinanceiraapp/",
+    "tiktok": "https://www.tiktok.com/@pazfinanceiraapp",
+    "playlist": "https://www.youtube.com/playlist?list=PLD3mnl_crSwI"
+  },
+  "idiomas": [
+    {
+      "id": "pt",
+      "locale": "pt-BR",
+      "nome": "Português"
+    },
+    {
+      "id": "en",
+      "locale": "en-US",
+      "nome": "English"
+    },
+    {
+      "id": "es",
+      "locale": "es-419",
+      "nome": "Español"
+    },
+    {
+      "id": "fr",
+      "locale": "fr-FR",
+      "nome": "Français"
+    },
+    {
+      "id": "de",
+      "locale": "de-DE",
+      "nome": "Deutsch"
+    },
+    {
+      "id": "it",
+      "locale": "it-IT",
+      "nome": "Italiano"
+    },
+    {
+      "id": "id",
+      "locale": "id",
+      "nome": "Bahasa Indonesia"
+    }
+  ],
+  "videos": [
+    {
+      "idioma": "pt",
+      "url": "https://www.youtube.com/shorts/KnAGbmE7hPM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "en",
+      "url": "https://www.youtube.com/shorts/xJO4xayDyMM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "es",
+      "url": "https://www.youtube.com/watch?v=2--VPW5j7UM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "fr",
+      "url": "https://www.youtube.com/watch?v=lPh9zlRj-gs",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "de",
+      "url": "https://www.youtube.com/shorts/zLJYuKwnq-g",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "it",
+      "url": "https://www.youtube.com/shorts/FG91jWAQinY",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "id",
+      "url": "https://www.youtube.com/shorts/e5kEow9shiM",
+      "tipo": "promocional",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    },
+    {
+      "idioma": "pt",
+      "url": "https://www.youtube.com/watch?v=x0YkcwZUD0Q",
+      "tipo": "tutorial",
+      "versao_demonstrada": "a confirmar",
+      "arquivo_original": "pendente"
+    }
+  ],
+  "novas_ferramentas": [
+    {
+      "id": "planejar-compras",
+      "nome": "Planejar compras",
+      "descricao": "Compare pagamento à vista e parcelado e avalie o impacto no orçamento.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    },
+    {
+      "id": "radar-financeiro",
+      "nome": "Radar financeiro",
+      "descricao": "Estime receitas e despesas por até 12 meses e identifique possíveis déficits.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    },
+    {
+      "id": "diagnostico-financeiro",
+      "nome": "Diagnóstico financeiro",
+      "descricao": "Revise renda comprometida, contas vencidas e evolução dos gastos.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    },
+    {
+      "id": "economia-assinaturas",
+      "nome": "Economia e assinaturas",
+      "descricao": "Revise custos recorrentes, aumentos e possíveis cobranças repetidas.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    },
+    {
+      "id": "registro-rapido",
+      "nome": "Registro rápido",
+      "descricao": "Registre por texto ou voz e confira as informações antes de salvar; voz depende do dispositivo e das permissões.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    },
+    {
+      "id": "planejamento-familiar",
+      "nome": "Planejamento familiar",
+      "descricao": "Organize rendas, despesas comuns, contribuições e metas de 2 a 10 integrantes; compartilhamento de resumo protegido somente para leitura.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    },
+    {
+      "id": "importar-extratos",
+      "nome": "Importar extratos",
+      "descricao": "Revise arquivos OFX, QFX, CSV e Excel compatíveis antes de salvar; sem conexão bancária automática.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    },
+    {
+      "id": "quitacao-dividas",
+      "nome": "Quitação de dívidas",
+      "descricao": "Simule prazos e juros com pagamentos e antecipações; resultados são estimativas.",
+      "modalidade": "Pro",
+      "plataformas": [
+        "Android",
+        "Windows"
+      ]
+    }
+  ],
+  "regras": [
+    "Licenças Pro por plataforma; consultar preço na loja.",
+    "Sincronização LAN requer Pro nos dois dispositivos, autorização e versões compatíveis. Não usa nuvem para transferir os registros.",
+    "A criação de backup é Pro. Android Free pode restaurar uma vez por instalação; no Windows restauração é Pro. Licença não é transferida por backup.",
+    "Câmera, voz e biometria dependem de hardware e permissões.",
+    "Simulações não garantem resultados.",
+    "Confirme detalhes por plataforma no manual antes de divulgar."
+  ]
+}

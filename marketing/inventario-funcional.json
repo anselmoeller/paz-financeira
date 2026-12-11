@@ -1,0 +1,2396 @@
+{
+  "pt": {
+    "Android": [
+      {
+        "id": "android-Language",
+        "title": "Idioma inicial"
+      },
+      {
+        "id": "android-AccessChoice",
+        "title": "Configuração de acesso"
+      },
+      {
+        "id": "android-Login",
+        "title": "Entrada e desbloqueio"
+      },
+      {
+        "id": "android-Home",
+        "title": "Menu principal"
+      },
+      {
+        "id": "android-Expenses",
+        "title": "Controle financeiro"
+      },
+      {
+        "id": "android-ExpenseForm",
+        "title": "Cadastrar e editar despesas"
+      },
+      {
+        "id": "android-Months",
+        "title": "Meses financeiros"
+      },
+      {
+        "id": "android-Options",
+        "title": "Opções do mês e relatórios"
+      },
+      {
+        "id": "android-Income",
+        "title": "Minha Renda"
+      },
+      {
+        "id": "android-IncomeForm",
+        "title": "Cadastrar fontes de renda"
+      },
+      {
+        "id": "android-Notes",
+        "title": "Anotações pessoais"
+      },
+      {
+        "id": "android-NoteForm",
+        "title": "Editar anotações"
+      },
+      {
+        "id": "android-AudioArchive",
+        "title": "Gerenciar áudios"
+      },
+      {
+        "id": "android-Tasks",
+        "title": "Lista de tarefas"
+      },
+      {
+        "id": "android-TaskForm",
+        "title": "Editar tarefas"
+      },
+      {
+        "id": "android-TaskListForm",
+        "title": "Gerenciar listas"
+      },
+      {
+        "id": "android-NotificationCenter",
+        "title": "Central de notificações"
+      },
+      {
+        "id": "android-FinancialForecast",
+        "title": "Previsão financeira"
+      },
+      {
+        "id": "android-Analytics",
+        "title": "Análise em gráfico"
+      },
+      {
+        "id": "android-SavingsPlan",
+        "title": "Meu plano de poupança"
+      },
+      {
+        "id": "android-SimpleReceipt",
+        "title": "Recibo simples"
+      },
+      {
+        "id": "android-Diary",
+        "title": "Minha História"
+      },
+      {
+        "id": "android-FinancialThoughts",
+        "title": "Reflexões financeiras"
+      },
+      {
+        "id": "android-Insight_buy",
+        "title": "Planejar compras"
+      },
+      {
+        "id": "android-Insight_radar",
+        "title": "Radar financeiro"
+      },
+      {
+        "id": "android-Insight_diagnosis",
+        "title": "Diagnóstico financeiro"
+      },
+      {
+        "id": "android-Insight_waste",
+        "title": "Economia e assinaturas"
+      },
+      {
+        "id": "android-Insight_quick",
+        "title": "Registro rápido"
+      },
+      {
+        "id": "android-Insight_family",
+        "title": "Planejamento familiar"
+      },
+      {
+        "id": "android-Insight_import",
+        "title": "Importar extratos"
+      },
+      {
+        "id": "android-Insight_debt",
+        "title": "Quitação de dívidas"
+      },
+      {
+        "id": "android-ProAccess",
+        "title": "Acesso Pro"
+      },
+      {
+        "id": "android-LanSync",
+        "title": "Sincronização local"
+      },
+      {
+        "id": "android-BackupRestore",
+        "title": "Backup e restauração"
+      },
+      {
+        "id": "android-Settings",
+        "title": "Configurações"
+      },
+      {
+        "id": "android-ChangeLanguage",
+        "title": "Mudar idioma"
+      },
+      {
+        "id": "android-CountryCurrency",
+        "title": "País e moeda"
+      },
+      {
+        "id": "android-TransferDatabase",
+        "title": "Copiar bancos de dados"
+      },
+      {
+        "id": "android-ClearData",
+        "title": "Limpeza e redefinição"
+      },
+      {
+        "id": "android-PermissionsCenter",
+        "title": "Permissões"
+      },
+      {
+        "id": "android-StorageDiagnostics",
+        "title": "Diagnóstico de armazenamento"
+      },
+      {
+        "id": "android-Explore",
+        "title": "Explorar o aplicativo"
+      },
+      {
+        "id": "android-Pro",
+        "title": "Compra e restauração Pro"
+      }
+    ],
+    "Windows": [
+      {
+        "id": "windows-Home",
+        "title": "Menu principal"
+      },
+      {
+        "id": "windows-Expenses",
+        "title": "Controle financeiro"
+      },
+      {
+        "id": "windows-Notes",
+        "title": "Anotações pessoais"
+      },
+      {
+        "id": "windows-Tasks",
+        "title": "Lista de tarefas"
+      },
+      {
+        "id": "windows-Income",
+        "title": "Minha Renda"
+      },
+      {
+        "id": "windows-Settings",
+        "title": "Configurações"
+      },
+      {
+        "id": "windows-ProAccess",
+        "title": "Acesso Pro"
+      },
+      {
+        "id": "windows-LanSync",
+        "title": "Sincronização local"
+      },
+      {
+        "id": "windows-BackupRestore",
+        "title": "Backup e restauração"
+      },
+      {
+        "id": "windows-AudioArchive",
+        "title": "Gerenciar áudios"
+      },
+      {
+        "id": "windows-FinancialForecast",
+        "title": "Previsão financeira"
+      },
+      {
+        "id": "windows-SavingsPlan",
+        "title": "Meu plano de poupança"
+      },
+      {
+        "id": "windows-Diary",
+        "title": "Minha História"
+      },
+      {
+        "id": "windows-Analytics",
+        "title": "Análise em gráfico"
+      },
+      {
+        "id": "windows-Receipts",
+        "title": "Recibo simples"
+      },
+      {
+        "id": "windows-FinancialThoughts",
+        "title": "Reflexões financeiras"
+      },
+      {
+        "id": "windows-ClearData",
+        "title": "Limpeza e redefinição"
+      },
+      {
+        "id": "windows-NotificationCenter",
+        "title": "Central de notificações"
+      },
+      {
+        "id": "windows-PermissionsCenter",
+        "title": "Permissões"
+      },
+      {
+        "id": "windows-Explore",
+        "title": "Explorar o aplicativo"
+      },
+      {
+        "id": "windows-Insight_buy",
+        "title": "Planejar compras"
+      },
+      {
+        "id": "windows-Insight_radar",
+        "title": "Radar financeiro"
+      },
+      {
+        "id": "windows-Insight_diagnosis",
+        "title": "Diagnóstico financeiro"
+      },
+      {
+        "id": "windows-Insight_waste",
+        "title": "Economia e assinaturas"
+      },
+      {
+        "id": "windows-Insight_quick",
+        "title": "Registro rápido"
+      },
+      {
+        "id": "windows-Insight_family",
+        "title": "Planejamento familiar"
+      },
+      {
+        "id": "windows-Insight_import",
+        "title": "Importar extratos"
+      },
+      {
+        "id": "windows-Insight_debt",
+        "title": "Quitação de dívidas"
+      },
+      {
+        "id": "windows-Appearance",
+        "title": "Aparência"
+      },
+      {
+        "id": "windows-Locale",
+        "title": "Idioma, país e moeda"
+      },
+      {
+        "id": "windows-ProfileBanks",
+        "title": "Gerenciar bancos"
+      },
+      {
+        "id": "windows-Security",
+        "title": "Segurança"
+      },
+      {
+        "id": "windows-Market",
+        "title": "Cotações"
+      },
+      {
+        "id": "windows-Storage",
+        "title": "Armazenamento"
+      },
+      {
+        "id": "windows-Help",
+        "title": "Ajuda"
+      },
+      {
+        "id": "windows-About",
+        "title": "Sobre"
+      },
+      {
+        "id": "windows-PrivacyPolicy",
+        "title": "Privacidade"
+      },
+      {
+        "id": "windows-Contact",
+        "title": "Contato"
+      },
+      {
+        "id": "windows-Updates",
+        "title": "Atualizações"
+      },
+      {
+        "id": "windows-Share",
+        "title": "Compartilhar aplicativo"
+      },
+      {
+        "id": "windows-Review",
+        "title": "Avaliar aplicativo"
+      }
+    ]
+  },
+  "en": {
+    "Android": [
+      {
+        "id": "android-Language",
+        "title": "Initial language"
+      },
+      {
+        "id": "android-AccessChoice",
+        "title": "Access setup"
+      },
+      {
+        "id": "android-Login",
+        "title": "Sign-in and unlock"
+      },
+      {
+        "id": "android-Home",
+        "title": "Main menu"
+      },
+      {
+        "id": "android-Expenses",
+        "title": "Financial management"
+      },
+      {
+        "id": "android-ExpenseForm",
+        "title": "Create and edit expenses"
+      },
+      {
+        "id": "android-Months",
+        "title": "Financial months"
+      },
+      {
+        "id": "android-Options",
+        "title": "Month options and reports"
+      },
+      {
+        "id": "android-Income",
+        "title": "My Income"
+      },
+      {
+        "id": "android-IncomeForm",
+        "title": "Register income sources"
+      },
+      {
+        "id": "android-Notes",
+        "title": "Personal notes"
+      },
+      {
+        "id": "android-NoteForm",
+        "title": "Edit notes"
+      },
+      {
+        "id": "android-AudioArchive",
+        "title": "Manage recordings"
+      },
+      {
+        "id": "android-Tasks",
+        "title": "Task list"
+      },
+      {
+        "id": "android-TaskForm",
+        "title": "Edit tasks"
+      },
+      {
+        "id": "android-TaskListForm",
+        "title": "Manage lists"
+      },
+      {
+        "id": "android-NotificationCenter",
+        "title": "Notification center"
+      },
+      {
+        "id": "android-FinancialForecast",
+        "title": "Financial forecast"
+      },
+      {
+        "id": "android-Analytics",
+        "title": "Chart analysis"
+      },
+      {
+        "id": "android-SavingsPlan",
+        "title": "My savings plan"
+      },
+      {
+        "id": "android-SimpleReceipt",
+        "title": "Simple receipt"
+      },
+      {
+        "id": "android-Diary",
+        "title": "My Story"
+      },
+      {
+        "id": "android-FinancialThoughts",
+        "title": "Financial reflections"
+      },
+      {
+        "id": "android-Insight_buy",
+        "title": "Purchase planning"
+      },
+      {
+        "id": "android-Insight_radar",
+        "title": "Financial radar"
+      },
+      {
+        "id": "android-Insight_diagnosis",
+        "title": "Financial diagnosis"
+      },
+      {
+        "id": "android-Insight_waste",
+        "title": "Savings and subscriptions"
+      },
+      {
+        "id": "android-Insight_quick",
+        "title": "Quick entry"
+      },
+      {
+        "id": "android-Insight_family",
+        "title": "Family planning"
+      },
+      {
+        "id": "android-Insight_import",
+        "title": "Import statements"
+      },
+      {
+        "id": "android-Insight_debt",
+        "title": "Debt repayment"
+      },
+      {
+        "id": "android-ProAccess",
+        "title": "Pro access"
+      },
+      {
+        "id": "android-LanSync",
+        "title": "Local synchronization"
+      },
+      {
+        "id": "android-BackupRestore",
+        "title": "Backup and restore"
+      },
+      {
+        "id": "android-Settings",
+        "title": "Settings"
+      },
+      {
+        "id": "android-ChangeLanguage",
+        "title": "Change language"
+      },
+      {
+        "id": "android-CountryCurrency",
+        "title": "Country and currency"
+      },
+      {
+        "id": "android-TransferDatabase",
+        "title": "Copy databases"
+      },
+      {
+        "id": "android-ClearData",
+        "title": "Cleanup and reset"
+      },
+      {
+        "id": "android-PermissionsCenter",
+        "title": "Permissions"
+      },
+      {
+        "id": "android-StorageDiagnostics",
+        "title": "Storage diagnostics"
+      },
+      {
+        "id": "android-Explore",
+        "title": "Explore the app"
+      },
+      {
+        "id": "android-Pro",
+        "title": "Pro purchase and restore"
+      }
+    ],
+    "Windows": [
+      {
+        "id": "windows-Home",
+        "title": "Main menu"
+      },
+      {
+        "id": "windows-Expenses",
+        "title": "Financial management"
+      },
+      {
+        "id": "windows-Notes",
+        "title": "Personal notes"
+      },
+      {
+        "id": "windows-Tasks",
+        "title": "Task list"
+      },
+      {
+        "id": "windows-Income",
+        "title": "My Income"
+      },
+      {
+        "id": "windows-Settings",
+        "title": "Settings"
+      },
+      {
+        "id": "windows-ProAccess",
+        "title": "Pro access"
+      },
+      {
+        "id": "windows-LanSync",
+        "title": "Local synchronization"
+      },
+      {
+        "id": "windows-BackupRestore",
+        "title": "Backup and restore"
+      },
+      {
+        "id": "windows-AudioArchive",
+        "title": "Manage recordings"
+      },
+      {
+        "id": "windows-FinancialForecast",
+        "title": "Financial forecast"
+      },
+      {
+        "id": "windows-SavingsPlan",
+        "title": "My savings plan"
+      },
+      {
+        "id": "windows-Diary",
+        "title": "My Story"
+      },
+      {
+        "id": "windows-Analytics",
+        "title": "Chart analysis"
+      },
+      {
+        "id": "windows-Receipts",
+        "title": "Simple receipt"
+      },
+      {
+        "id": "windows-FinancialThoughts",
+        "title": "Financial reflections"
+      },
+      {
+        "id": "windows-ClearData",
+        "title": "Cleanup and reset"
+      },
+      {
+        "id": "windows-NotificationCenter",
+        "title": "Notification center"
+      },
+      {
+        "id": "windows-PermissionsCenter",
+        "title": "Permissions"
+      },
+      {
+        "id": "windows-Explore",
+        "title": "Explore the app"
+      },
+      {
+        "id": "windows-Insight_buy",
+        "title": "Purchase planning"
+      },
+      {
+        "id": "windows-Insight_radar",
+        "title": "Financial radar"
+      },
+      {
+        "id": "windows-Insight_diagnosis",
+        "title": "Financial diagnosis"
+      },
+      {
+        "id": "windows-Insight_waste",
+        "title": "Savings and subscriptions"
+      },
+      {
+        "id": "windows-Insight_quick",
+        "title": "Quick entry"
+      },
+      {
+        "id": "windows-Insight_family",
+        "title": "Family planning"
+      },
+      {
+        "id": "windows-Insight_import",
+        "title": "Import statements"
+      },
+      {
+        "id": "windows-Insight_debt",
+        "title": "Debt repayment"
+      },
+      {
+        "id": "windows-Appearance",
+        "title": "Appearance"
+      },
+      {
+        "id": "windows-Locale",
+        "title": "Language, country and currency"
+      },
+      {
+        "id": "windows-ProfileBanks",
+        "title": "Manage databases"
+      },
+      {
+        "id": "windows-Security",
+        "title": "Security"
+      },
+      {
+        "id": "windows-Market",
+        "title": "Market rates"
+      },
+      {
+        "id": "windows-Storage",
+        "title": "Storage"
+      },
+      {
+        "id": "windows-Help",
+        "title": "Help"
+      },
+      {
+        "id": "windows-About",
+        "title": "About"
+      },
+      {
+        "id": "windows-PrivacyPolicy",
+        "title": "Privacy"
+      },
+      {
+        "id": "windows-Contact",
+        "title": "Contact"
+      },
+      {
+        "id": "windows-Updates",
+        "title": "Updates"
+      },
+      {
+        "id": "windows-Share",
+        "title": "Share app"
+      },
+      {
+        "id": "windows-Review",
+        "title": "Review app"
+      }
+    ]
+  },
+  "es": {
+    "Android": [
+      {
+        "id": "android-Language",
+        "title": "Idioma inicial"
+      },
+      {
+        "id": "android-AccessChoice",
+        "title": "Configuración de acceso"
+      },
+      {
+        "id": "android-Login",
+        "title": "Entrada y desbloqueo"
+      },
+      {
+        "id": "android-Home",
+        "title": "Menú principal"
+      },
+      {
+        "id": "android-Expenses",
+        "title": "Gestión financiera"
+      },
+      {
+        "id": "android-ExpenseForm",
+        "title": "Crear y editar gastos"
+      },
+      {
+        "id": "android-Months",
+        "title": "Meses financieros"
+      },
+      {
+        "id": "android-Options",
+        "title": "Opciones del mes e informes"
+      },
+      {
+        "id": "android-Income",
+        "title": "Mis ingresos"
+      },
+      {
+        "id": "android-IncomeForm",
+        "title": "Registrar fuentes de ingresos"
+      },
+      {
+        "id": "android-Notes",
+        "title": "Notas personales"
+      },
+      {
+        "id": "android-NoteForm",
+        "title": "Editar notas"
+      },
+      {
+        "id": "android-AudioArchive",
+        "title": "Gestionar audios"
+      },
+      {
+        "id": "android-Tasks",
+        "title": "Lista de tareas"
+      },
+      {
+        "id": "android-TaskForm",
+        "title": "Editar tareas"
+      },
+      {
+        "id": "android-TaskListForm",
+        "title": "Gestionar listas"
+      },
+      {
+        "id": "android-NotificationCenter",
+        "title": "Centro de notificaciones"
+      },
+      {
+        "id": "android-FinancialForecast",
+        "title": "Previsión financiera"
+      },
+      {
+        "id": "android-Analytics",
+        "title": "Análisis gráfico"
+      },
+      {
+        "id": "android-SavingsPlan",
+        "title": "Mi plan de ahorro"
+      },
+      {
+        "id": "android-SimpleReceipt",
+        "title": "Recibo simple"
+      },
+      {
+        "id": "android-Diary",
+        "title": "Mi historia"
+      },
+      {
+        "id": "android-FinancialThoughts",
+        "title": "Reflexiones financieras"
+      },
+      {
+        "id": "android-Insight_buy",
+        "title": "Planificar compras"
+      },
+      {
+        "id": "android-Insight_radar",
+        "title": "Radar financiero"
+      },
+      {
+        "id": "android-Insight_diagnosis",
+        "title": "Diagnóstico financiero"
+      },
+      {
+        "id": "android-Insight_waste",
+        "title": "Ahorro y suscripciones"
+      },
+      {
+        "id": "android-Insight_quick",
+        "title": "Registro rápido"
+      },
+      {
+        "id": "android-Insight_family",
+        "title": "Planificación familiar"
+      },
+      {
+        "id": "android-Insight_import",
+        "title": "Importar extractos"
+      },
+      {
+        "id": "android-Insight_debt",
+        "title": "Liquidación de deudas"
+      },
+      {
+        "id": "android-ProAccess",
+        "title": "Acceso Pro"
+      },
+      {
+        "id": "android-LanSync",
+        "title": "Sincronización local"
+      },
+      {
+        "id": "android-BackupRestore",
+        "title": "Copia y restauración"
+      },
+      {
+        "id": "android-Settings",
+        "title": "Configuración"
+      },
+      {
+        "id": "android-ChangeLanguage",
+        "title": "Cambiar idioma"
+      },
+      {
+        "id": "android-CountryCurrency",
+        "title": "País y moneda"
+      },
+      {
+        "id": "android-TransferDatabase",
+        "title": "Copiar bases de datos"
+      },
+      {
+        "id": "android-ClearData",
+        "title": "Limpieza y restablecimiento"
+      },
+      {
+        "id": "android-PermissionsCenter",
+        "title": "Permisos"
+      },
+      {
+        "id": "android-StorageDiagnostics",
+        "title": "Diagnóstico de almacenamiento"
+      },
+      {
+        "id": "android-Explore",
+        "title": "Explorar la aplicación"
+      },
+      {
+        "id": "android-Pro",
+        "title": "Compra y restauración Pro"
+      }
+    ],
+    "Windows": [
+      {
+        "id": "windows-Home",
+        "title": "Menú principal"
+      },
+      {
+        "id": "windows-Expenses",
+        "title": "Gestión financiera"
+      },
+      {
+        "id": "windows-Notes",
+        "title": "Notas personales"
+      },
+      {
+        "id": "windows-Tasks",
+        "title": "Lista de tareas"
+      },
+      {
+        "id": "windows-Income",
+        "title": "Mis ingresos"
+      },
+      {
+        "id": "windows-Settings",
+        "title": "Configuración"
+      },
+      {
+        "id": "windows-ProAccess",
+        "title": "Acceso Pro"
+      },
+      {
+        "id": "windows-LanSync",
+        "title": "Sincronización local"
+      },
+      {
+        "id": "windows-BackupRestore",
+        "title": "Copia y restauración"
+      },
+      {
+        "id": "windows-AudioArchive",
+        "title": "Gestionar audios"
+      },
+      {
+        "id": "windows-FinancialForecast",
+        "title": "Previsión financiera"
+      },
+      {
+        "id": "windows-SavingsPlan",
+        "title": "Mi plan de ahorro"
+      },
+      {
+        "id": "windows-Diary",
+        "title": "Mi historia"
+      },
+      {
+        "id": "windows-Analytics",
+        "title": "Análisis gráfico"
+      },
+      {
+        "id": "windows-Receipts",
+        "title": "Recibo simple"
+      },
+      {
+        "id": "windows-FinancialThoughts",
+        "title": "Reflexiones financieras"
+      },
+      {
+        "id": "windows-ClearData",
+        "title": "Limpieza y restablecimiento"
+      },
+      {
+        "id": "windows-NotificationCenter",
+        "title": "Centro de notificaciones"
+      },
+      {
+        "id": "windows-PermissionsCenter",
+        "title": "Permisos"
+      },
+      {
+        "id": "windows-Explore",
+        "title": "Explorar la aplicación"
+      },
+      {
+        "id": "windows-Insight_buy",
+        "title": "Planificar compras"
+      },
+      {
+        "id": "windows-Insight_radar",
+        "title": "Radar financiero"
+      },
+      {
+        "id": "windows-Insight_diagnosis",
+        "title": "Diagnóstico financiero"
+      },
+      {
+        "id": "windows-Insight_waste",
+        "title": "Ahorro y suscripciones"
+      },
+      {
+        "id": "windows-Insight_quick",
+        "title": "Registro rápido"
+      },
+      {
+        "id": "windows-Insight_family",
+        "title": "Planificación familiar"
+      },
+      {
+        "id": "windows-Insight_import",
+        "title": "Importar extractos"
+      },
+      {
+        "id": "windows-Insight_debt",
+        "title": "Liquidación de deudas"
+      },
+      {
+        "id": "windows-Appearance",
+        "title": "Apariencia"
+      },
+      {
+        "id": "windows-Locale",
+        "title": "Idioma, país y moneda"
+      },
+      {
+        "id": "windows-ProfileBanks",
+        "title": "Gestionar bases"
+      },
+      {
+        "id": "windows-Security",
+        "title": "Seguridad"
+      },
+      {
+        "id": "windows-Market",
+        "title": "Cotizaciones"
+      },
+      {
+        "id": "windows-Storage",
+        "title": "Almacenamiento"
+      },
+      {
+        "id": "windows-Help",
+        "title": "Ayuda"
+      },
+      {
+        "id": "windows-About",
+        "title": "Acerca de"
+      },
+      {
+        "id": "windows-PrivacyPolicy",
+        "title": "Privacidad"
+      },
+      {
+        "id": "windows-Contact",
+        "title": "Contacto"
+      },
+      {
+        "id": "windows-Updates",
+        "title": "Actualizaciones"
+      },
+      {
+        "id": "windows-Share",
+        "title": "Compartir aplicación"
+      },
+      {
+        "id": "windows-Review",
+        "title": "Valorar aplicación"
+      }
+    ]
+  },
+  "fr": {
+    "Android": [
+      {
+        "id": "android-Language",
+        "title": "Langue initiale"
+      },
+      {
+        "id": "android-AccessChoice",
+        "title": "Configuration de l’accès"
+      },
+      {
+        "id": "android-Login",
+        "title": "Connexion et déverrouillage"
+      },
+      {
+        "id": "android-Home",
+        "title": "Menu principal"
+      },
+      {
+        "id": "android-Expenses",
+        "title": "Gestion financière"
+      },
+      {
+        "id": "android-ExpenseForm",
+        "title": "Créer et modifier des dépenses"
+      },
+      {
+        "id": "android-Months",
+        "title": "Mois financiers"
+      },
+      {
+        "id": "android-Options",
+        "title": "Options du mois et rapports"
+      },
+      {
+        "id": "android-Income",
+        "title": "Mes revenus"
+      },
+      {
+        "id": "android-IncomeForm",
+        "title": "Enregistrer des sources de revenus"
+      },
+      {
+        "id": "android-Notes",
+        "title": "Notes personnelles"
+      },
+      {
+        "id": "android-NoteForm",
+        "title": "Modifier les notes"
+      },
+      {
+        "id": "android-AudioArchive",
+        "title": "Gérer les enregistrements"
+      },
+      {
+        "id": "android-Tasks",
+        "title": "Liste de tâches"
+      },
+      {
+        "id": "android-TaskForm",
+        "title": "Modifier les tâches"
+      },
+      {
+        "id": "android-TaskListForm",
+        "title": "Gérer les listes"
+      },
+      {
+        "id": "android-NotificationCenter",
+        "title": "Centre de notifications"
+      },
+      {
+        "id": "android-FinancialForecast",
+        "title": "Prévisions financières"
+      },
+      {
+        "id": "android-Analytics",
+        "title": "Analyse graphique"
+      },
+      {
+        "id": "android-SavingsPlan",
+        "title": "Mon plan d’épargne"
+      },
+      {
+        "id": "android-SimpleReceipt",
+        "title": "Reçu simple"
+      },
+      {
+        "id": "android-Diary",
+        "title": "Mon histoire"
+      },
+      {
+        "id": "android-FinancialThoughts",
+        "title": "Réflexions financières"
+      },
+      {
+        "id": "android-Insight_buy",
+        "title": "Planifier les achats"
+      },
+      {
+        "id": "android-Insight_radar",
+        "title": "Radar financier"
+      },
+      {
+        "id": "android-Insight_diagnosis",
+        "title": "Diagnostic financier"
+      },
+      {
+        "id": "android-Insight_waste",
+        "title": "Économies et abonnements"
+      },
+      {
+        "id": "android-Insight_quick",
+        "title": "Saisie rapide"
+      },
+      {
+        "id": "android-Insight_family",
+        "title": "Planification familiale"
+      },
+      {
+        "id": "android-Insight_import",
+        "title": "Importer les relevés"
+      },
+      {
+        "id": "android-Insight_debt",
+        "title": "Remboursement des dettes"
+      },
+      {
+        "id": "android-ProAccess",
+        "title": "Accès Pro"
+      },
+      {
+        "id": "android-LanSync",
+        "title": "Synchronisation locale"
+      },
+      {
+        "id": "android-BackupRestore",
+        "title": "Sauvegarde et restauration"
+      },
+      {
+        "id": "android-Settings",
+        "title": "Paramètres"
+      },
+      {
+        "id": "android-ChangeLanguage",
+        "title": "Changer de langue"
+      },
+      {
+        "id": "android-CountryCurrency",
+        "title": "Pays et devise"
+      },
+      {
+        "id": "android-TransferDatabase",
+        "title": "Copier les bases de données"
+      },
+      {
+        "id": "android-ClearData",
+        "title": "Nettoyage et réinitialisation"
+      },
+      {
+        "id": "android-PermissionsCenter",
+        "title": "Autorisations"
+      },
+      {
+        "id": "android-StorageDiagnostics",
+        "title": "Diagnostic du stockage"
+      },
+      {
+        "id": "android-Explore",
+        "title": "Découvrir l’application"
+      },
+      {
+        "id": "android-Pro",
+        "title": "Achat et restauration Pro"
+      }
+    ],
+    "Windows": [
+      {
+        "id": "windows-Home",
+        "title": "Menu principal"
+      },
+      {
+        "id": "windows-Expenses",
+        "title": "Gestion financière"
+      },
+      {
+        "id": "windows-Notes",
+        "title": "Notes personnelles"
+      },
+      {
+        "id": "windows-Tasks",
+        "title": "Liste de tâches"
+      },
+      {
+        "id": "windows-Income",
+        "title": "Mes revenus"
+      },
+      {
+        "id": "windows-Settings",
+        "title": "Paramètres"
+      },
+      {
+        "id": "windows-ProAccess",
+        "title": "Accès Pro"
+      },
+      {
+        "id": "windows-LanSync",
+        "title": "Synchronisation locale"
+      },
+      {
+        "id": "windows-BackupRestore",
+        "title": "Sauvegarde et restauration"
+      },
+      {
+        "id": "windows-AudioArchive",
+        "title": "Gérer les enregistrements"
+      },
+      {
+        "id": "windows-FinancialForecast",
+        "title": "Prévisions financières"
+      },
+      {
+        "id": "windows-SavingsPlan",
+        "title": "Mon plan d’épargne"
+      },
+      {
+        "id": "windows-Diary",
+        "title": "Mon histoire"
+      },
+      {
+        "id": "windows-Analytics",
+        "title": "Analyse graphique"
+      },
+      {
+        "id": "windows-Receipts",
+        "title": "Reçu simple"
+      },
+      {
+        "id": "windows-FinancialThoughts",
+        "title": "Réflexions financières"
+      },
+      {
+        "id": "windows-ClearData",
+        "title": "Nettoyage et réinitialisation"
+      },
+      {
+        "id": "windows-NotificationCenter",
+        "title": "Centre de notifications"
+      },
+      {
+        "id": "windows-PermissionsCenter",
+        "title": "Autorisations"
+      },
+      {
+        "id": "windows-Explore",
+        "title": "Découvrir l’application"
+      },
+      {
+        "id": "windows-Insight_buy",
+        "title": "Planifier les achats"
+      },
+      {
+        "id": "windows-Insight_radar",
+        "title": "Radar financier"
+      },
+      {
+        "id": "windows-Insight_diagnosis",
+        "title": "Diagnostic financier"
+      },
+      {
+        "id": "windows-Insight_waste",
+        "title": "Économies et abonnements"
+      },
+      {
+        "id": "windows-Insight_quick",
+        "title": "Saisie rapide"
+      },
+      {
+        "id": "windows-Insight_family",
+        "title": "Planification familiale"
+      },
+      {
+        "id": "windows-Insight_import",
+        "title": "Importer les relevés"
+      },
+      {
+        "id": "windows-Insight_debt",
+        "title": "Remboursement des dettes"
+      },
+      {
+        "id": "windows-Appearance",
+        "title": "Apparence"
+      },
+      {
+        "id": "windows-Locale",
+        "title": "Langue, pays et devise"
+      },
+      {
+        "id": "windows-ProfileBanks",
+        "title": "Gérer les bases"
+      },
+      {
+        "id": "windows-Security",
+        "title": "Sécurité"
+      },
+      {
+        "id": "windows-Market",
+        "title": "Cotations"
+      },
+      {
+        "id": "windows-Storage",
+        "title": "Stockage"
+      },
+      {
+        "id": "windows-Help",
+        "title": "Aide"
+      },
+      {
+        "id": "windows-About",
+        "title": "À propos"
+      },
+      {
+        "id": "windows-PrivacyPolicy",
+        "title": "Confidentialité"
+      },
+      {
+        "id": "windows-Contact",
+        "title": "Contact"
+      },
+      {
+        "id": "windows-Updates",
+        "title": "Mises à jour"
+      },
+      {
+        "id": "windows-Share",
+        "title": "Partager l’application"
+      },
+      {
+        "id": "windows-Review",
+        "title": "Évaluer l’application"
+      }
+    ]
+  },
+  "de": {
+    "Android": [
+      {
+        "id": "android-Language",
+        "title": "Erste Sprache"
+      },
+      {
+        "id": "android-AccessChoice",
+        "title": "Zugang einrichten"
+      },
+      {
+        "id": "android-Login",
+        "title": "Anmeldung und Entsperren"
+      },
+      {
+        "id": "android-Home",
+        "title": "Hauptmenü"
+      },
+      {
+        "id": "android-Expenses",
+        "title": "Finanzverwaltung"
+      },
+      {
+        "id": "android-ExpenseForm",
+        "title": "Ausgaben erfassen und bearbeiten"
+      },
+      {
+        "id": "android-Months",
+        "title": "Finanzmonate"
+      },
+      {
+        "id": "android-Options",
+        "title": "Monatsoptionen und Berichte"
+      },
+      {
+        "id": "android-Income",
+        "title": "Meine Einnahmen"
+      },
+      {
+        "id": "android-IncomeForm",
+        "title": "Einnahmequellen erfassen"
+      },
+      {
+        "id": "android-Notes",
+        "title": "Persönliche Notizen"
+      },
+      {
+        "id": "android-NoteForm",
+        "title": "Notizen bearbeiten"
+      },
+      {
+        "id": "android-AudioArchive",
+        "title": "Aufnahmen verwalten"
+      },
+      {
+        "id": "android-Tasks",
+        "title": "Aufgabenliste"
+      },
+      {
+        "id": "android-TaskForm",
+        "title": "Aufgaben bearbeiten"
+      },
+      {
+        "id": "android-TaskListForm",
+        "title": "Listen verwalten"
+      },
+      {
+        "id": "android-NotificationCenter",
+        "title": "Benachrichtigungszentrale"
+      },
+      {
+        "id": "android-FinancialForecast",
+        "title": "Finanzprognose"
+      },
+      {
+        "id": "android-Analytics",
+        "title": "Diagrammanalyse"
+      },
+      {
+        "id": "android-SavingsPlan",
+        "title": "Mein Sparplan"
+      },
+      {
+        "id": "android-SimpleReceipt",
+        "title": "Einfacher Beleg"
+      },
+      {
+        "id": "android-Diary",
+        "title": "Meine Geschichte"
+      },
+      {
+        "id": "android-FinancialThoughts",
+        "title": "Finanzgedanken"
+      },
+      {
+        "id": "android-Insight_buy",
+        "title": "Käufe planen"
+      },
+      {
+        "id": "android-Insight_radar",
+        "title": "Finanzradar"
+      },
+      {
+        "id": "android-Insight_diagnosis",
+        "title": "Finanzdiagnose"
+      },
+      {
+        "id": "android-Insight_waste",
+        "title": "Einsparungen und Abos"
+      },
+      {
+        "id": "android-Insight_quick",
+        "title": "Schnellerfassung"
+      },
+      {
+        "id": "android-Insight_family",
+        "title": "Familienplanung"
+      },
+      {
+        "id": "android-Insight_import",
+        "title": "Kontoauszüge importieren"
+      },
+      {
+        "id": "android-Insight_debt",
+        "title": "Schulden tilgen"
+      },
+      {
+        "id": "android-ProAccess",
+        "title": "Pro-Zugang"
+      },
+      {
+        "id": "android-LanSync",
+        "title": "Lokale Synchronisierung"
+      },
+      {
+        "id": "android-BackupRestore",
+        "title": "Sicherung und Wiederherstellung"
+      },
+      {
+        "id": "android-Settings",
+        "title": "Einstellungen"
+      },
+      {
+        "id": "android-ChangeLanguage",
+        "title": "Sprache ändern"
+      },
+      {
+        "id": "android-CountryCurrency",
+        "title": "Land und Währung"
+      },
+      {
+        "id": "android-TransferDatabase",
+        "title": "Datenbanken kopieren"
+      },
+      {
+        "id": "android-ClearData",
+        "title": "Bereinigung und Zurücksetzen"
+      },
+      {
+        "id": "android-PermissionsCenter",
+        "title": "Berechtigungen"
+      },
+      {
+        "id": "android-StorageDiagnostics",
+        "title": "Speicherdiagnose"
+      },
+      {
+        "id": "android-Explore",
+        "title": "App erkunden"
+      },
+      {
+        "id": "android-Pro",
+        "title": "Pro-Kauf und Wiederherstellung"
+      }
+    ],
+    "Windows": [
+      {
+        "id": "windows-Home",
+        "title": "Hauptmenü"
+      },
+      {
+        "id": "windows-Expenses",
+        "title": "Finanzverwaltung"
+      },
+      {
+        "id": "windows-Notes",
+        "title": "Persönliche Notizen"
+      },
+      {
+        "id": "windows-Tasks",
+        "title": "Aufgabenliste"
+      },
+      {
+        "id": "windows-Income",
+        "title": "Meine Einnahmen"
+      },
+      {
+        "id": "windows-Settings",
+        "title": "Einstellungen"
+      },
+      {
+        "id": "windows-ProAccess",
+        "title": "Pro-Zugang"
+      },
+      {
+        "id": "windows-LanSync",
+        "title": "Lokale Synchronisierung"
+      },
+      {
+        "id": "windows-BackupRestore",
+        "title": "Sicherung und Wiederherstellung"
+      },
+      {
+        "id": "windows-AudioArchive",
+        "title": "Aufnahmen verwalten"
+      },
+      {
+        "id": "windows-FinancialForecast",
+        "title": "Finanzprognose"
+      },
+      {
+        "id": "windows-SavingsPlan",
+        "title": "Mein Sparplan"
+      },
+      {
+        "id": "windows-Diary",
+        "title": "Meine Geschichte"
+      },
+      {
+        "id": "windows-Analytics",
+        "title": "Diagrammanalyse"
+      },
+      {
+        "id": "windows-Receipts",
+        "title": "Einfacher Beleg"
+      },
+      {
+        "id": "windows-FinancialThoughts",
+        "title": "Finanzgedanken"
+      },
+      {
+        "id": "windows-ClearData",
+        "title": "Bereinigung und Zurücksetzen"
+      },
+      {
+        "id": "windows-NotificationCenter",
+        "title": "Benachrichtigungszentrale"
+      },
+      {
+        "id": "windows-PermissionsCenter",
+        "title": "Berechtigungen"
+      },
+      {
+        "id": "windows-Explore",
+        "title": "App erkunden"
+      },
+      {
+        "id": "windows-Insight_buy",
+        "title": "Käufe planen"
+      },
+      {
+        "id": "windows-Insight_radar",
+        "title": "Finanzradar"
+      },
+      {
+        "id": "windows-Insight_diagnosis",
+        "title": "Finanzdiagnose"
+      },
+      {
+        "id": "windows-Insight_waste",
+        "title": "Einsparungen und Abos"
+      },
+      {
+        "id": "windows-Insight_quick",
+        "title": "Schnellerfassung"
+      },
+      {
+        "id": "windows-Insight_family",
+        "title": "Familienplanung"
+      },
+      {
+        "id": "windows-Insight_import",
+        "title": "Kontoauszüge importieren"
+      },
+      {
+        "id": "windows-Insight_debt",
+        "title": "Schulden tilgen"
+      },
+      {
+        "id": "windows-Appearance",
+        "title": "Darstellung"
+      },
+      {
+        "id": "windows-Locale",
+        "title": "Sprache, Land und Währung"
+      },
+      {
+        "id": "windows-ProfileBanks",
+        "title": "Datenbanken verwalten"
+      },
+      {
+        "id": "windows-Security",
+        "title": "Sicherheit"
+      },
+      {
+        "id": "windows-Market",
+        "title": "Kurse"
+      },
+      {
+        "id": "windows-Storage",
+        "title": "Speicher"
+      },
+      {
+        "id": "windows-Help",
+        "title": "Hilfe"
+      },
+      {
+        "id": "windows-About",
+        "title": "Über"
+      },
+      {
+        "id": "windows-PrivacyPolicy",
+        "title": "Datenschutz"
+      },
+      {
+        "id": "windows-Contact",
+        "title": "Kontakt"
+      },
+      {
+        "id": "windows-Updates",
+        "title": "Updates"
+      },
+      {
+        "id": "windows-Share",
+        "title": "App teilen"
+      },
+      {
+        "id": "windows-Review",
+        "title": "App bewerten"
+      }
+    ]
+  },
+  "id": {
+    "Android": [
+      {
+        "id": "android-Language",
+        "title": "Bahasa awal"
+      },
+      {
+        "id": "android-AccessChoice",
+        "title": "Pengaturan akses"
+      },
+      {
+        "id": "android-Login",
+        "title": "Masuk dan buka kunci"
+      },
+      {
+        "id": "android-Home",
+        "title": "Menu utama"
+      },
+      {
+        "id": "android-Expenses",
+        "title": "Pengelolaan keuangan"
+      },
+      {
+        "id": "android-ExpenseForm",
+        "title": "Buat dan ubah pengeluaran"
+      },
+      {
+        "id": "android-Months",
+        "title": "Bulan keuangan"
+      },
+      {
+        "id": "android-Options",
+        "title": "Opsi bulan dan laporan"
+      },
+      {
+        "id": "android-Income",
+        "title": "Penghasilan saya"
+      },
+      {
+        "id": "android-IncomeForm",
+        "title": "Catat sumber penghasilan"
+      },
+      {
+        "id": "android-Notes",
+        "title": "Catatan pribadi"
+      },
+      {
+        "id": "android-NoteForm",
+        "title": "Ubah catatan"
+      },
+      {
+        "id": "android-AudioArchive",
+        "title": "Kelola rekaman"
+      },
+      {
+        "id": "android-Tasks",
+        "title": "Daftar tugas"
+      },
+      {
+        "id": "android-TaskForm",
+        "title": "Ubah tugas"
+      },
+      {
+        "id": "android-TaskListForm",
+        "title": "Kelola daftar"
+      },
+      {
+        "id": "android-NotificationCenter",
+        "title": "Pusat notifikasi"
+      },
+      {
+        "id": "android-FinancialForecast",
+        "title": "Prakiraan keuangan"
+      },
+      {
+        "id": "android-Analytics",
+        "title": "Analisis grafik"
+      },
+      {
+        "id": "android-SavingsPlan",
+        "title": "Rencana tabungan saya"
+      },
+      {
+        "id": "android-SimpleReceipt",
+        "title": "Kuitansi sederhana"
+      },
+      {
+        "id": "android-Diary",
+        "title": "Kisah saya"
+      },
+      {
+        "id": "android-FinancialThoughts",
+        "title": "Refleksi keuangan"
+      },
+      {
+        "id": "android-Insight_buy",
+        "title": "Rencanakan pembelian"
+      },
+      {
+        "id": "android-Insight_radar",
+        "title": "Radar keuangan"
+      },
+      {
+        "id": "android-Insight_diagnosis",
+        "title": "Diagnosis keuangan"
+      },
+      {
+        "id": "android-Insight_waste",
+        "title": "Penghematan dan langganan"
+      },
+      {
+        "id": "android-Insight_quick",
+        "title": "Pencatatan cepat"
+      },
+      {
+        "id": "android-Insight_family",
+        "title": "Perencanaan keluarga"
+      },
+      {
+        "id": "android-Insight_import",
+        "title": "Impor mutasi rekening"
+      },
+      {
+        "id": "android-Insight_debt",
+        "title": "Pelunasan utang"
+      },
+      {
+        "id": "android-ProAccess",
+        "title": "Akses Pro"
+      },
+      {
+        "id": "android-LanSync",
+        "title": "Sinkronisasi lokal"
+      },
+      {
+        "id": "android-BackupRestore",
+        "title": "Cadangan dan pemulihan"
+      },
+      {
+        "id": "android-Settings",
+        "title": "Pengaturan"
+      },
+      {
+        "id": "android-ChangeLanguage",
+        "title": "Ganti bahasa"
+      },
+      {
+        "id": "android-CountryCurrency",
+        "title": "Negara dan mata uang"
+      },
+      {
+        "id": "android-TransferDatabase",
+        "title": "Salin basis data"
+      },
+      {
+        "id": "android-ClearData",
+        "title": "Pembersihan dan reset"
+      },
+      {
+        "id": "android-PermissionsCenter",
+        "title": "Izin"
+      },
+      {
+        "id": "android-StorageDiagnostics",
+        "title": "Diagnosis penyimpanan"
+      },
+      {
+        "id": "android-Explore",
+        "title": "Jelajahi aplikasi"
+      },
+      {
+        "id": "android-Pro",
+        "title": "Pembelian dan pemulihan Pro"
+      }
+    ],
+    "Windows": [
+      {
+        "id": "windows-Home",
+        "title": "Menu utama"
+      },
+      {
+        "id": "windows-Expenses",
+        "title": "Pengelolaan keuangan"
+      },
+      {
+        "id": "windows-Notes",
+        "title": "Catatan pribadi"
+      },
+      {
+        "id": "windows-Tasks",
+        "title": "Daftar tugas"
+      },
+      {
+        "id": "windows-Income",
+        "title": "Penghasilan saya"
+      },
+      {
+        "id": "windows-Settings",
+        "title": "Pengaturan"
+      },
+      {
+        "id": "windows-ProAccess",
+        "title": "Akses Pro"
+      },
+      {
+        "id": "windows-LanSync",
+        "title": "Sinkronisasi lokal"
+      },
+      {
+        "id": "windows-BackupRestore",
+        "title": "Cadangan dan pemulihan"
+      },
+      {
+        "id": "windows-AudioArchive",
+        "title": "Kelola rekaman"
+      },
+      {
+        "id": "windows-FinancialForecast",
+        "title": "Prakiraan keuangan"
+      },
+      {
+        "id": "windows-SavingsPlan",
+        "title": "Rencana tabungan saya"
+      },
+      {
+        "id": "windows-Diary",
+        "title": "Kisah saya"
+      },
+      {
+        "id": "windows-Analytics",
+        "title": "Analisis grafik"
+      },
+      {
+        "id": "windows-Receipts",
+        "title": "Kuitansi sederhana"
+      },
+      {
+        "id": "windows-FinancialThoughts",
+        "title": "Refleksi keuangan"
+      },
+      {
+        "id": "windows-ClearData",
+        "title": "Pembersihan dan reset"
+      },
+      {
+        "id": "windows-NotificationCenter",
+        "title": "Pusat notifikasi"
+      },
+      {
+        "id": "windows-PermissionsCenter",
+        "title": "Izin"
+      },
+      {
+        "id": "windows-Explore",
+        "title": "Jelajahi aplikasi"
+      },
+      {
+        "id": "windows-Insight_buy",
+        "title": "Rencanakan pembelian"
+      },
+      {
+        "id": "windows-Insight_radar",
+        "title": "Radar keuangan"
+      },
+      {
+        "id": "windows-Insight_diagnosis",
+        "title": "Diagnosis keuangan"
+      },
+      {
+        "id": "windows-Insight_waste",
+        "title": "Penghematan dan langganan"
+      },
+      {
+        "id": "windows-Insight_quick",
+        "title": "Pencatatan cepat"
+      },
+      {
+        "id": "windows-Insight_family",
+        "title": "Perencanaan keluarga"
+      },
+      {
+        "id": "windows-Insight_import",
+        "title": "Impor mutasi rekening"
+      },
+      {
+        "id": "windows-Insight_debt",
+        "title": "Pelunasan utang"
+      },
+      {
+        "id": "windows-Appearance",
+        "title": "Tampilan"
+      },
+      {
+        "id": "windows-Locale",
+        "title": "Bahasa, negara dan mata uang"
+      },
+      {
+        "id": "windows-ProfileBanks",
+        "title": "Kelola basis data"
+      },
+      {
+        "id": "windows-Security",
+        "title": "Keamanan"
+      },
+      {
+        "id": "windows-Market",
+        "title": "Kurs pasar"
+      },
+      {
+        "id": "windows-Storage",
+        "title": "Penyimpanan"
+      },
+      {
+        "id": "windows-Help",
+        "title": "Bantuan"
+      },
+      {
+        "id": "windows-About",
+        "title": "Tentang"
+      },
+      {
+        "id": "windows-PrivacyPolicy",
+        "title": "Privasi"
+      },
+      {
+        "id": "windows-Contact",
+        "title": "Kontak"
+      },
+      {
+        "id": "windows-Updates",
+        "title": "Pembaruan"
+      },
+      {
+        "id": "windows-Share",
+        "title": "Bagikan aplikasi"
+      },
+      {
+        "id": "windows-Review",
+        "title": "Beri ulasan"
+      }
+    ]
+  },
+  "it": {
+    "Android": [
+      {
+        "id": "android-Language",
+        "title": "Lingua iniziale"
+      },
+      {
+        "id": "android-AccessChoice",
+        "title": "Configurazione dell’accesso"
+      },
+      {
+        "id": "android-Login",
+        "title": "Accesso e sblocco"
+      },
+      {
+        "id": "android-Home",
+        "title": "Menu principale"
+      },
+      {
+        "id": "android-Expenses",
+        "title": "Gestione finanziaria"
+      },
+      {
+        "id": "android-ExpenseForm",
+        "title": "Creare e modificare spese"
+      },
+      {
+        "id": "android-Months",
+        "title": "Mesi finanziari"
+      },
+      {
+        "id": "android-Options",
+        "title": "Opzioni del mese e rapporti"
+      },
+      {
+        "id": "android-Income",
+        "title": "Le mie entrate"
+      },
+      {
+        "id": "android-IncomeForm",
+        "title": "Registrare fonti di entrata"
+      },
+      {
+        "id": "android-Notes",
+        "title": "Note personali"
+      },
+      {
+        "id": "android-NoteForm",
+        "title": "Modificare note"
+      },
+      {
+        "id": "android-AudioArchive",
+        "title": "Gestire registrazioni"
+      },
+      {
+        "id": "android-Tasks",
+        "title": "Elenco attività"
+      },
+      {
+        "id": "android-TaskForm",
+        "title": "Modificare attività"
+      },
+      {
+        "id": "android-TaskListForm",
+        "title": "Gestire elenchi"
+      },
+      {
+        "id": "android-NotificationCenter",
+        "title": "Centro notifiche"
+      },
+      {
+        "id": "android-FinancialForecast",
+        "title": "Previsioni finanziarie"
+      },
+      {
+        "id": "android-Analytics",
+        "title": "Analisi grafica"
+      },
+      {
+        "id": "android-SavingsPlan",
+        "title": "Il mio piano di risparmio"
+      },
+      {
+        "id": "android-SimpleReceipt",
+        "title": "Ricevuta semplice"
+      },
+      {
+        "id": "android-Diary",
+        "title": "La mia storia"
+      },
+      {
+        "id": "android-FinancialThoughts",
+        "title": "Riflessioni finanziarie"
+      },
+      {
+        "id": "android-Insight_buy",
+        "title": "Pianificare acquisti"
+      },
+      {
+        "id": "android-Insight_radar",
+        "title": "Radar finanziario"
+      },
+      {
+        "id": "android-Insight_diagnosis",
+        "title": "Diagnosi finanziaria"
+      },
+      {
+        "id": "android-Insight_waste",
+        "title": "Risparmio e abbonamenti"
+      },
+      {
+        "id": "android-Insight_quick",
+        "title": "Registrazione rapida"
+      },
+      {
+        "id": "android-Insight_family",
+        "title": "Pianificazione familiare"
+      },
+      {
+        "id": "android-Insight_import",
+        "title": "Importare estratti conto"
+      },
+      {
+        "id": "android-Insight_debt",
+        "title": "Estinzione dei debiti"
+      },
+      {
+        "id": "android-ProAccess",
+        "title": "Accesso Pro"
+      },
+      {
+        "id": "android-LanSync",
+        "title": "Sincronizzazione locale"
+      },
+      {
+        "id": "android-BackupRestore",
+        "title": "Backup e ripristino"
+      },
+      {
+        "id": "android-Settings",
+        "title": "Impostazioni"
+      },
+      {
+        "id": "android-ChangeLanguage",
+        "title": "Cambiare lingua"
+      },
+      {
+        "id": "android-CountryCurrency",
+        "title": "Paese e valuta"
+      },
+      {
+        "id": "android-TransferDatabase",
+        "title": "Copiare database"
+      },
+      {
+        "id": "android-ClearData",
+        "title": "Pulizia e ripristino"
+      },
+      {
+        "id": "android-PermissionsCenter",
+        "title": "Autorizzazioni"
+      },
+      {
+        "id": "android-StorageDiagnostics",
+        "title": "Diagnostica archiviazione"
+      },
+      {
+        "id": "android-Explore",
+        "title": "Esplora l’app"
+      },
+      {
+        "id": "android-Pro",
+        "title": "Acquisto e ripristino Pro"
+      }
+    ],
+    "Windows": [
+      {
+        "id": "windows-Home",
+        "title": "Menu principale"
+      },
+      {
+        "id": "windows-Expenses",
+        "title": "Gestione finanziaria"
+      },
+      {
+        "id": "windows-Notes",
+        "title": "Note personali"
+      },
+      {
+        "id": "windows-Tasks",
+        "title": "Elenco attività"
+      },
+      {
+        "id": "windows-Income",
+        "title": "Le mie entrate"
+      },
+      {
+        "id": "windows-Settings",
+        "title": "Impostazioni"
+      },
+      {
+        "id": "windows-ProAccess",
+        "title": "Accesso Pro"
+      },
+      {
+        "id": "windows-LanSync",
+        "title": "Sincronizzazione locale"
+      },
+      {
+        "id": "windows-BackupRestore",
+        "title": "Backup e ripristino"
+      },
+      {
+        "id": "windows-AudioArchive",
+        "title": "Gestire registrazioni"
+      },
+      {
+        "id": "windows-FinancialForecast",
+        "title": "Previsioni finanziarie"
+      },
+      {
+        "id": "windows-SavingsPlan",
+        "title": "Il mio piano di risparmio"
+      },
+      {
+        "id": "windows-Diary",
+        "title": "La mia storia"
+      },
+      {
+        "id": "windows-Analytics",
+        "title": "Analisi grafica"
+      },
+      {
+        "id": "windows-Receipts",
+        "title": "Ricevuta semplice"
+      },
+      {
+        "id": "windows-FinancialThoughts",
+        "title": "Riflessioni finanziarie"
+      },
+      {
+        "id": "windows-ClearData",
+        "title": "Pulizia e ripristino"
+      },
+      {
+        "id": "windows-NotificationCenter",
+        "title": "Centro notifiche"
+      },
+      {
+        "id": "windows-PermissionsCenter",
+        "title": "Autorizzazioni"
+      },
+      {
+        "id": "windows-Explore",
+        "title": "Esplora l’app"
+      },
+      {
+        "id": "windows-Insight_buy",
+        "title": "Pianificare acquisti"
+      },
+      {
+        "id": "windows-Insight_radar",
+        "title": "Radar finanziario"
+      },
+      {
+        "id": "windows-Insight_diagnosis",
+        "title": "Diagnosi finanziaria"
+      },
+      {
+        "id": "windows-Insight_waste",
+        "title": "Risparmio e abbonamenti"
+      },
+      {
+        "id": "windows-Insight_quick",
+        "title": "Registrazione rapida"
+      },
+      {
+        "id": "windows-Insight_family",
+        "title": "Pianificazione familiare"
+      },
+      {
+        "id": "windows-Insight_import",
+        "title": "Importare estratti conto"
+      },
+      {
+        "id": "windows-Insight_debt",
+        "title": "Estinzione dei debiti"
+      },
+      {
+        "id": "windows-Appearance",
+        "title": "Aspetto"
+      },
+      {
+        "id": "windows-Locale",
+        "title": "Lingua, paese e valuta"
+      },
+      {
+        "id": "windows-ProfileBanks",
+        "title": "Gestire database"
+      },
+      {
+        "id": "windows-Security",
+        "title": "Sicurezza"
+      },
+      {
+        "id": "windows-Market",
+        "title": "Quotazioni"
+      },
+      {
+        "id": "windows-Storage",
+        "title": "Archiviazione"
+      },
+      {
+        "id": "windows-Help",
+        "title": "Aiuto"
+      },
+      {
+        "id": "windows-About",
+        "title": "Informazioni"
+      },
+      {
+        "id": "windows-PrivacyPolicy",
+        "title": "Privacy"
+      },
+      {
+        "id": "windows-Contact",
+        "title": "Contatti"
+      },
+      {
+        "id": "windows-Updates",
+        "title": "Aggiornamenti"
+      },
+      {
+        "id": "windows-Share",
+        "title": "Condividere app"
+      },
+      {
+        "id": "windows-Review",
+        "title": "Valutare app"
+      }
+    ]
+  }
+}
