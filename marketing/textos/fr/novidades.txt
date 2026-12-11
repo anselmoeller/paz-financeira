@@ -1,1 +1,1 @@
-Interface plus claire, synchronisation par événements, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Parcours vocaux simplifiés selon la compatibilité.
+Paix Financière 2.5.0 : une gestion financière plus fluide et plus claire. Synchronisation par événements entre Android et Windows, interface épurée, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Enregistrement et dictée simplifiés ; saisie vocale selon la compatibilité de l’appareil.

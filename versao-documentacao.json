@@ -1,0 +1,52 @@
+{
+  "versao_referencia": "2.5.0",
+  "versao_conteudo_revisado": "2.5.0",
+  "lojas": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.anspro.mymoney.app",
+    "microsoft_store": "https://apps.microsoft.com/detail/9N6FN4RZTFW4"
+  },
+  "pdf": {
+    "manual/manual-pt.pdf": {
+      "sha256": "8fce55f544d0090a66fe7474c5942d8ee17ac015fc310ddb6d9f649e68fd0081"
+    },
+    "manual/novidades-pt.pdf": {
+      "sha256": "150d982311df6fbfca989b594b66097dd73215dcfb296e3b7be722901830e272"
+    },
+    "manual/manual-en.pdf": {
+      "sha256": "9bc6245b8297f09ca869b3375a8699ca24c03f1782706c963d7adc3138008be7"
+    },
+    "manual/novidades-en.pdf": {
+      "sha256": "2c8faa51be97e42d817da9cfdfb560eb0b8b9678f5e07c86c5df0f2181a97454"
+    },
+    "manual/manual-es.pdf": {
+      "sha256": "233c44185225f8ea9c0a0b2ba9b5ca4fae91185ee6b7520dd98bdc63233b1d05"
+    },
+    "manual/novidades-es.pdf": {
+      "sha256": "8ed632224f66f3816954ded661c057e380a8e598153e68bbf82ea4594ad28c31"
+    },
+    "manual/manual-fr.pdf": {
+      "sha256": "112a12e796d15b2c7a4e03ef864e37582ce9d76d72d5d49c24dc9b8b9bf3ecfa"
+    },
+    "manual/novidades-fr.pdf": {
+      "sha256": "6078d5b81c35e468107cf0dd8335a178b73fe6f2eb5ab85a3f2874ef0b3f6fef"
+    },
+    "manual/manual-de.pdf": {
+      "sha256": "4d1e5449cdff0eebda4276d4cb2c86e81dd9e37322eb208acdc1da1f7f171373"
+    },
+    "manual/novidades-de.pdf": {
+      "sha256": "a650dee9249b2bb8915550d669c5d0523cf2b96e08b74df49271329a84066659"
+    },
+    "manual/manual-it.pdf": {
+      "sha256": "4d57b0005f8ef995ba0e2ed57e922f35c66ce172e005353ce4d669b2dc785b03"
+    },
+    "manual/novidades-it.pdf": {
+      "sha256": "cd148c48b8dc3288ddb08e752e6f158dae93bf6c465f230254ee34e80534b774"
+    },
+    "manual/manual-id.pdf": {
+      "sha256": "b51ba7d26eb973dcdfbae032c69511d55eb304b7091059a06e4f1cdf40eb1557"
+    },
+    "manual/novidades-id.pdf": {
+      "sha256": "8ad96271481943bf4999c4db2537a1bf5d6d0ba6222f52ee4f3da6b250de9b9d"
+    }
+  }
+}

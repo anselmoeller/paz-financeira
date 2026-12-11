@@ -32,3 +32,8 @@ Mulai dengan fitur pengelolaan gratis dan kenali fitur Pro. Tersedia tujuh bahas
 Versi acuan 2.5.0 — dalam persiapan. Periksa versi yang tersedia di setiap toko.
 Antarmuka lebih jelas, sinkronisasi berbasis peristiwa, perbaikan cadangan, keamanan, aksesibilitas, dan perhitungan keuangan. Alur suara lebih sederhana sesuai kompatibilitas.
 Mulai gratis di Android atau Windows. Pro dibeli sekali pada setiap platform, tanpa biaya bulanan — lihat toko resmi.
+
+[PFREF]
+Versi referensi 2.5.0. Periksa versi yang tersedia di setiap toko.
+Ketenangan Finansial 2.5.0: kelola keuangan dengan lebih lancar dan jelas. Sinkronisasi berbasis peristiwa antara Android dan Windows, antarmuka lebih rapi, serta perbaikan cadangan, keamanan, aksesibilitas dan perhitungan keuangan. Perekaman dan dikte lebih praktis; pencatatan suara sesuai kompatibilitas perangkat.
+Mulai gratis di Android atau Windows. Pro dibeli sekali pada setiap platform, tanpa biaya bulanan — lihat toko resmi.

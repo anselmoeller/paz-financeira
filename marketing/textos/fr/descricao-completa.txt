@@ -32,3 +32,8 @@ Commencez avec les fonctions gratuites d’organisation et découvrez Pro. Sept 
 Version de référence 2.5.0 — en préparation. Vérifiez la version disponible dans chaque boutique.
 Interface plus claire, synchronisation par événements, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Parcours vocaux simplifiés selon la compatibilité.
 Commencez gratuitement sur Android ou Windows. Pro est un achat unique par plateforme, sans abonnement mensuel : consultez la boutique officielle.
+
+[PFREF]
+Version de référence 2.5.0. Vérifiez la version disponible dans chaque boutique.
+Paix Financière 2.5.0 : une gestion financière plus fluide et plus claire. Synchronisation par événements entre Android et Windows, interface épurée, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Enregistrement et dictée simplifiés ; saisie vocale selon la compatibilité de l’appareil.
+Commencez gratuitement sur Android ou Windows. Pro est un achat unique par plateforme, sans abonnement mensuel : consultez la boutique officielle.

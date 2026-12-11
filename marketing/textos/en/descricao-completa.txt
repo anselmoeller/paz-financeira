@@ -32,3 +32,8 @@ Start with free organization tools and explore Pro features when you need them. 
 Reference version 2.5.0 — in preparation. Check the version available in each store.
 Clearer interface, event-driven sync, improved backups, security, accessibility and financial calculations. Simplified voice flows, subject to device compatibility.
 Start free on Android or Windows. Pro is a one-time purchase on each platform, with no monthly fee — check the official store.
+
+[PFREF]
+Reference version 2.5.0. Check the version available in each store.
+Financial Peace 2.5.0: a smoother, clearer way to organize your finances. Event-driven Android–Windows sync, a cleaner interface, improved backups, security, accessibility and financial calculations. Fewer steps for recording and dictation; voice entry depends on device compatibility.
+Start free on Android or Windows. Pro is a one-time purchase on each platform, with no monthly fee — check the official store.

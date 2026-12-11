@@ -1,1 +1,1 @@
-Interfaz más clara, sincronización por eventos y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Flujos de voz simplificados según compatibilidad.
+Paz Financiera 2.5.0: más fluidez y claridad para organizar tus finanzas. Sincronización por eventos entre Android y Windows, interfaz más limpia y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Grabación y dictado con menos pasos; registro por voz según la compatibilidad del dispositivo.

@@ -1,1 +1,1 @@
-Clearer interface, event-driven sync, improved backups, security, accessibility and financial calculations. Simplified voice flows, subject to device compatibility.
+Financial Peace 2.5.0: a smoother, clearer way to organize your finances. Event-driven Android–Windows sync, a cleaner interface, improved backups, security, accessibility and financial calculations. Fewer steps for recording and dictation; voice entry depends on device compatibility.

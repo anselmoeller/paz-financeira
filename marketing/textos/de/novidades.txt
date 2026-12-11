@@ -1,1 +1,1 @@
-Übersichtlichere Oberfläche, ereignisgesteuerte Synchronisierung, verbesserte Sicherungen, Sicherheit, Barrierefreiheit und Finanzberechnungen. Vereinfachte Sprachabläufe je nach Kompatibilität.
+Finanzielle Ruhe 2.5.0: Finanzen übersichtlicher und flüssiger organisieren. Ereignisgesteuerte Android–Windows-Synchronisierung, klarere Oberfläche, verbesserte Backups, Sicherheit, Barrierefreiheit und Finanzberechnungen. Weniger Schritte bei Aufnahme und Diktat; Spracheingabe abhängig vom Gerät.

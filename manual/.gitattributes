@@ -1,0 +1,2 @@
+# Preserve PDF binary bytes on all platforms.
+*.pdf -text -diff -merge

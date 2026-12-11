@@ -1,1 +1,1 @@
-Antarmuka lebih jelas, sinkronisasi berbasis peristiwa, perbaikan cadangan, keamanan, aksesibilitas, dan perhitungan keuangan. Alur suara lebih sederhana sesuai kompatibilitas.
+Ketenangan Finansial 2.5.0: kelola keuangan dengan lebih lancar dan jelas. Sinkronisasi berbasis peristiwa antara Android dan Windows, antarmuka lebih rapi, serta perbaikan cadangan, keamanan, aksesibilitas dan perhitungan keuangan. Perekaman dan dikte lebih praktis; pencatatan suara sesuai kompatibilitas perangkat.

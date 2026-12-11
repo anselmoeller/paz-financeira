@@ -32,3 +32,8 @@ Comienza con las funciones gratuitas de organización y descubre Pro. Elige entr
 Versión de referencia 2.5.0 — en preparación. Consulta la versión disponible en cada tienda.
 Interfaz más clara, sincronización por eventos y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Flujos de voz simplificados según compatibilidad.
 Empieza gratis en Android o Windows. Pro es una compra única por plataforma, sin mensualidades: consulta la tienda oficial.
+
+[PFREF]
+Versión de referencia 2.5.0. Consulta la versión disponible en cada tienda.
+Paz Financiera 2.5.0: más fluidez y claridad para organizar tus finanzas. Sincronización por eventos entre Android y Windows, interfaz más limpia y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Grabación y dictado con menos pasos; registro por voz según la compatibilidad del dispositivo.
+Empieza gratis en Android o Windows. Pro es una compra única por plataforma, sin mensualidades: consulta la tienda oficial.

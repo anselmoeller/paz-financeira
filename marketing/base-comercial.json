@@ -1,6 +1,6 @@
 {
   "versao_documentada": "2.5.0",
-  "publicacao_nas_lojas": "Em preparacao; confirmar disponibilidade em cada loja antes de anunciar.",
+  "publicacao_nas_lojas": "Consulte a versao efetivamente disponivel nas lojas oficiais.",
   "links": {
     "site": "https://anselmoeller.github.io/paz-financeira/",
     "catalogo": "https://anselmoeller.github.io/paz-financeira/recursos/",
@@ -200,32 +200,45 @@
   ],
   "atualizacao_250": {
     "pt": {
-      "situacao": "Versão de referência 2.5.0 — em preparação. Confira a versão disponível em cada loja.",
+      "situacao": "Versão de referência 2.5.0. Confira a versão disponível em cada loja.",
       "novidades": "Interface mais clara, sincronização por eventos, melhorias de backup, segurança, acessibilidade e cálculos financeiros. Fluxos de voz simplificados, conforme compatibilidade do dispositivo."
     },
     "en": {
-      "situacao": "Reference version 2.5.0 — in preparation. Check the version available in each store.",
+      "situacao": "Reference version 2.5.0. Check the version available in each store.",
       "novidades": "Clearer interface, event-driven sync, improved backups, security, accessibility and financial calculations. Simplified voice flows, subject to device compatibility."
     },
     "es": {
-      "situacao": "Versión de referencia 2.5.0 — en preparación. Consulta la versión disponible en cada tienda.",
+      "situacao": "Versión de referencia 2.5.0. Consulta la versión disponible en cada tienda.",
       "novidades": "Interfaz más clara, sincronización por eventos y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Flujos de voz simplificados según compatibilidad."
     },
     "fr": {
-      "situacao": "Version de référence 2.5.0 — en préparation. Vérifiez la version disponible dans chaque boutique.",
+      "situacao": "Version de référence 2.5.0. Vérifiez la version disponible dans chaque boutique.",
       "novidades": "Interface plus claire, synchronisation par événements, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Parcours vocaux simplifiés selon la compatibilité."
     },
     "de": {
-      "situacao": "Referenzversion 2.5.0 — in Vorbereitung. Prüfen Sie die verfügbare Version im jeweiligen Store.",
+      "situacao": "Referenzversion 2.5.0. Prüfen Sie die verfügbare Version im jeweiligen Store.",
       "novidades": "Übersichtlichere Oberfläche, ereignisgesteuerte Synchronisierung, verbesserte Sicherungen, Sicherheit, Barrierefreiheit und Finanzberechnungen. Vereinfachte Sprachabläufe je nach Kompatibilität."
     },
     "it": {
-      "situacao": "Versione di riferimento 2.5.0 — in preparazione. Verifica la versione disponibile in ciascuno store.",
+      "situacao": "Versione di riferimento 2.5.0. Verifica la versione disponibile in ogni store.",
       "novidades": "Interfaccia più chiara, sincronizzazione per eventi, miglioramenti a backup, sicurezza, accessibilità e calcoli finanziari. Flussi vocali semplificati secondo compatibilità."
     },
     "id": {
-      "situacao": "Versi acuan 2.5.0 — dalam persiapan. Periksa versi yang tersedia di setiap toko.",
+      "situacao": "Versi referensi 2.5.0. Periksa versi yang tersedia di setiap toko.",
       "novidades": "Antarmuka lebih jelas, sinkronisasi berbasis peristiwa, perbaikan cadangan, keamanan, aksesibilitas, dan perhitungan keuangan. Alur suara lebih sederhana sesuai kompatibilitas."
+    }
+  },
+  "versao_conteudo_revisado": "2.5.0",
+  "ultima_atualizacao": {
+    "versao": "2.5.0",
+    "novidades": {
+      "pt": "Paz Financeira 2.5.0: mais fluidez e clareza para organizar sua vida financeira. Sincronização por eventos entre Android e Windows, interface mais limpa, melhorias em backups, segurança, acessibilidade e cálculos financeiros. Gravação e ditado com menos etapas; registro por voz conforme a compatibilidade do aparelho.",
+      "en": "Financial Peace 2.5.0: a smoother, clearer way to organize your finances. Event-driven Android–Windows sync, a cleaner interface, improved backups, security, accessibility and financial calculations. Fewer steps for recording and dictation; voice entry depends on device compatibility.",
+      "es": "Paz Financiera 2.5.0: más fluidez y claridad para organizar tus finanzas. Sincronización por eventos entre Android y Windows, interfaz más limpia y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Grabación y dictado con menos pasos; registro por voz según la compatibilidad del dispositivo.",
+      "fr": "Paix Financière 2.5.0 : une gestion financière plus fluide et plus claire. Synchronisation par événements entre Android et Windows, interface épurée, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Enregistrement et dictée simplifiés ; saisie vocale selon la compatibilité de l’appareil.",
+      "de": "Finanzielle Ruhe 2.5.0: Finanzen übersichtlicher und flüssiger organisieren. Ereignisgesteuerte Android–Windows-Synchronisierung, klarere Oberfläche, verbesserte Backups, Sicherheit, Barrierefreiheit und Finanzberechnungen. Weniger Schritte bei Aufnahme und Diktat; Spracheingabe abhängig vom Gerät.",
+      "it": "Serenità Finanziaria 2.5.0: organizza le finanze con maggiore fluidità e chiarezza. Sincronizzazione per eventi tra Android e Windows, interfaccia più pulita, miglioramenti a backup, sicurezza, accessibilità e calcoli. Registrazione e dettatura semplificate; inserimento vocale secondo la compatibilità del dispositivo.",
+      "id": "Ketenangan Finansial 2.5.0: kelola keuangan dengan lebih lancar dan jelas. Sinkronisasi berbasis peristiwa antara Android dan Windows, antarmuka lebih rapi, serta perbaikan cadangan, keamanan, aksesibilitas dan perhitungan keuangan. Perekaman dan dikte lebih praktis; pencatatan suara sesuai kompatibilitas perangkat."
     }
   }
 }

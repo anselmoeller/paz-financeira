@@ -32,3 +32,8 @@ Beginnen Sie mit den kostenlosen Organisationsfunktionen und entdecken Sie Pro. 
 Referenzversion 2.5.0 — in Vorbereitung. Prüfen Sie die verfügbare Version im jeweiligen Store.
 Übersichtlichere Oberfläche, ereignisgesteuerte Synchronisierung, verbesserte Sicherungen, Sicherheit, Barrierefreiheit und Finanzberechnungen. Vereinfachte Sprachabläufe je nach Kompatibilität.
 Kostenlos auf Android oder Windows starten. Pro ist ein Einmalkauf je Plattform ohne Monatsgebühr – siehe offiziellen Store.
+
+[PFREF]
+Referenzversion 2.5.0. Prüfen Sie die verfügbare Version im jeweiligen Store.
+Finanzielle Ruhe 2.5.0: Finanzen übersichtlicher und flüssiger organisieren. Ereignisgesteuerte Android–Windows-Synchronisierung, klarere Oberfläche, verbesserte Backups, Sicherheit, Barrierefreiheit und Finanzberechnungen. Weniger Schritte bei Aufnahme und Diktat; Spracheingabe abhängig vom Gerät.
+Kostenlos auf Android oder Windows starten. Pro ist ein Einmalkauf je Plattform ohne Monatsgebühr – siehe offiziellen Store.
