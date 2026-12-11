@@ -27,3 +27,8 @@ PRIVACY AND BACKUPS
 Choose PIN access and biometric authentication on compatible devices. Pro lets you create encrypted backups. Keep the original PIN or recovery code somewhere safe. Audio recordings can be exported separately. The free version allows one backup restore per installation; a backup does not transfer the Pro license.
 
 Start with free organization tools and explore Pro features when you need them. Choose from seven languages and select your country and currency. The app does not perform banking transactions or require bank credentials for statement file imports. Forecasts and simulations are estimates based on your entries, not guarantees or a substitute for professional advice.
+
+[PF250]
+Reference version 2.5.0 — in preparation. Check the version available in each store.
+Clearer interface, event-driven sync, improved backups, security, accessibility and financial calculations. Simplified voice flows, subject to device compatibility.
+Start free on Android or Windows. Pro is a one-time purchase on each platform, with no monthly fee — check the official store.

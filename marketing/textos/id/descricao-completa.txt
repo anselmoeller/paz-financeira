@@ -27,3 +27,8 @@ PRIVASI DAN CADANGAN
 Gunakan PIN dan autentikasi biometrik pada perangkat yang kompatibel. Pro memungkinkan pembuatan cadangan terenkripsi. Simpan PIN asli atau kode pemulihan di tempat aman. Rekaman audio dapat diekspor secara terpisah. Versi gratis memungkinkan satu kali pemulihan cadangan per instalasi; lisensi Pro tidak ikut dipindahkan melalui cadangan.
 
 Mulai dengan fitur pengelolaan gratis dan kenali fitur Pro. Tersedia tujuh bahasa serta pilihan negara dan mata uang. Aplikasi tidak melakukan transaksi bank atau meminta kredensial bank untuk impor file mutasi rekening. Proyeksi merupakan perkiraan berdasarkan data Anda, bukan jaminan hasil atau pengganti nasihat profesional.
+
+[PF250]
+Versi acuan 2.5.0 — dalam persiapan. Periksa versi yang tersedia di setiap toko.
+Antarmuka lebih jelas, sinkronisasi berbasis peristiwa, perbaikan cadangan, keamanan, aksesibilitas, dan perhitungan keuangan. Alur suara lebih sederhana sesuai kompatibilitas.
+Mulai gratis di Android atau Windows. Pro dibeli sekali pada setiap platform, tanpa biaya bulanan — lihat toko resmi.

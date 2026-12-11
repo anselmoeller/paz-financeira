@@ -1,4 +1,1 @@
-Paz Financeira 2.0 expands financial planning.
-• New Pro tools: purchase planning, financial radar, budget checkup, savings and subscriptions, quick entry, family budgeting, statement import and debt payoff.
-• Preventive alerts and transaction review.
-• Improvements to local sync, backups, PDFs, reminders and security.
+Clearer interface, event-driven sync, improved backups, security, accessibility and financial calculations. Simplified voice flows, subject to device compatibility.

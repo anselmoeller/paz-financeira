@@ -27,3 +27,8 @@ PRIVACIDAD Y COPIAS DE SEGURIDAD
 Elige acceso con PIN y biometría en dispositivos compatibles. Pro permite crear copias cifradas. Guarda en un lugar seguro el PIN original o el código de recuperación. Las grabaciones de audio se pueden exportar por separado. La versión gratuita permite restaurar una copia una vez por instalación; la licencia Pro no se transfiere con la copia.
 
 Comienza con las funciones gratuitas de organización y descubre Pro. Elige entre siete idiomas y selecciona país y moneda. La aplicación no realiza transacciones bancarias ni requiere credenciales bancarias para importar archivos de extractos. Las proyecciones son estimaciones basadas en tus datos, no garantías de resultados ni sustitutos de asesoramiento profesional.
+
+[PF250]
+Versión de referencia 2.5.0 — en preparación. Consulta la versión disponible en cada tienda.
+Interfaz más clara, sincronización por eventos y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Flujos de voz simplificados según compatibilidad.
+Empieza gratis en Android o Windows. Pro es una compra única por plataforma, sin mensualidades: consulta la tienda oficial.

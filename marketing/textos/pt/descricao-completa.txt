@@ -29,3 +29,8 @@ Escolha acesso com PIN e, em aparelhos compatíveis, biometria. O Pro permite cr
 
 SEU PLANEJAMENTO, SUAS ESCOLHAS
 Comece com as funções gratuitas de organização e conheça as ferramentas Pro. O aplicativo oferece sete idiomas e seleção de país e moeda. Não realiza transações bancárias nem exige credenciais bancárias para importar extratos. Projeções e simulações são estimativas baseadas nos dados informados; não garantem resultados nem substituem orientação profissional.
+
+[PF250]
+Versão de referência 2.5.0 — em preparação. Confira a versão disponível em cada loja.
+Interface mais clara, sincronização por eventos, melhorias de backup, segurança, acessibilidade e cálculos financeiros. Fluxos de voz simplificados, conforme compatibilidade do dispositivo.
+Comece gratuitamente no Android ou no Windows. O Pro é compra única em cada plataforma, sem mensalidade — confira na loja oficial.

@@ -55,4 +55,10 @@ https://anselmoeller.github.io/paz-financeira/manual/manual-id.html
 https://anselmoeller.github.io/paz-financeira/manual/manual-id.pdf
 https://anselmoeller.github.io/paz-financeira/manual/manual-it.html
 https://anselmoeller.github.io/paz-financeira/manual/manual-it.pdf
-https://anselmoeller.github.io/paz-financeira/marketing/
+https://anselmoeller.github.io/paz-financeira/manual/novidades-pt.pdf
+https://anselmoeller.github.io/paz-financeira/manual/novidades-en.pdf
+https://anselmoeller.github.io/paz-financeira/manual/novidades-es.pdf
+https://anselmoeller.github.io/paz-financeira/manual/novidades-fr.pdf
+https://anselmoeller.github.io/paz-financeira/manual/novidades-de.pdf
+https://anselmoeller.github.io/paz-financeira/manual/novidades-it.pdf
+https://anselmoeller.github.io/paz-financeira/manual/novidades-id.pdf

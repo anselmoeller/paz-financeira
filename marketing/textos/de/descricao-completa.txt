@@ -27,3 +27,8 @@ DATENSCHUTZ UND BACKUPS
 Nutzen Sie einen PIN und auf kompatiblen Geräten biometrische Anmeldung. Mit Pro erstellen Sie verschlüsselte Backups. Bewahren Sie den ursprünglichen PIN oder Wiederherstellungscode sicher auf. Audioaufnahmen lassen sich separat exportieren. Die kostenlose Version erlaubt eine Backup-Wiederherstellung pro Installation. Die Pro-Lizenz wird nicht per Backup übertragen.
 
 Beginnen Sie mit den kostenlosen Organisationsfunktionen und entdecken Sie Pro. Die App unterstützt sieben Sprachen sowie die Auswahl von Land und Währung. Sie führt keine Banktransaktionen aus und benötigt für den Dateiimport keine Bankzugangsdaten. Prognosen sind Schätzungen auf Grundlage Ihrer Eingaben und keine Ergebnisgarantie oder professionelle Beratung.
+
+[PF250]
+Referenzversion 2.5.0 — in Vorbereitung. Prüfen Sie die verfügbare Version im jeweiligen Store.
+Übersichtlichere Oberfläche, ereignisgesteuerte Synchronisierung, verbesserte Sicherungen, Sicherheit, Barrierefreiheit und Finanzberechnungen. Vereinfachte Sprachabläufe je nach Kompatibilität.
+Kostenlos auf Android oder Windows starten. Pro ist ein Einmalkauf je Plattform ohne Monatsgebühr – siehe offiziellen Store.

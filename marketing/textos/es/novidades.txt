@@ -1,4 +1,1 @@
-Paz Financeira 2.0 amplía la planificación financiera.
-• Nuevas herramientas Pro: planificar compras, radar y diagnóstico financiero, ahorro y suscripciones, registro rápido, presupuesto familiar, importación de extractos y pago de deudas.
-• Alertas preventivas y revisión de movimientos.
-• Mejoras en sincronización local, copias de seguridad, PDF, recordatorios y seguridad.
+Interfaz más clara, sincronización por eventos y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Flujos de voz simplificados según compatibilidad.

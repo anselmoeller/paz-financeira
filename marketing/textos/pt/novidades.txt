@@ -1,4 +1,1 @@
-O Paz Financeira 2.0 amplia o planejamento financeiro.
-• Novas ferramentas Pro: planejar compras, radar e diagnóstico financeiro, economia e assinaturas, registro rápido, planejamento familiar, importação de extratos e quitação de dívidas.
-• Alertas preventivos e revisão de lançamentos.
-• Melhorias na sincronização local, backups, PDFs, notificações e segurança.
+Interface mais clara, sincronização por eventos, melhorias de backup, segurança, acessibilidade e cálculos financeiros. Fluxos de voz simplificados, conforme compatibilidade do dispositivo.

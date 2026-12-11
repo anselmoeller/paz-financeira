@@ -1,6 +1,6 @@
 # Central oficial de marketing — Paz Financeira
 
-Biblioteca pública de marca, materiais promocionais, documentação e referências comerciais. Base documentada: 2.0.0.
+Biblioteca pública de marca, materiais promocionais, documentação e referências comerciais. Base documentada: 2.5.0.
 
 - `index.html`: catálogo visual.
 - `catalogo.json`: índice estruturado dos recursos e seus endereços.

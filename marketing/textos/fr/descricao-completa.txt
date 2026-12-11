@@ -27,3 +27,8 @@ CONFIDENTIALITÉ ET SAUVEGARDES
 Choisissez l’accès par code PIN et, sur les appareils compatibles, par biométrie. Pro permet de créer des sauvegardes chiffrées. Conservez le PIN d’origine ou le code de récupération en lieu sûr. Les enregistrements audio peuvent être exportés séparément. La version gratuite permet une restauration par installation ; la licence Pro n’est pas transférée par la sauvegarde.
 
 Commencez avec les fonctions gratuites d’organisation et découvrez Pro. Sept langues, choix du pays et de la devise sont disponibles. L’application ne réalise pas de transactions bancaires et n’exige pas d’identifiants bancaires pour importer des fichiers de relevés. Les projections sont des estimations, sans garantie de résultat ni remplacement d’un conseil professionnel.
+
+[PF250]
+Version de référence 2.5.0 — en préparation. Vérifiez la version disponible dans chaque boutique.
+Interface plus claire, synchronisation par événements, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Parcours vocaux simplifiés selon la compatibilité.
+Commencez gratuitement sur Android ou Windows. Pro est un achat unique par plateforme, sans abonnement mensuel : consultez la boutique officielle.

@@ -1,10 +1,10 @@
 # Guia editorial — Paz Financeira
 
-Base documentada: 2.0.0. Confirme a disponibilidade nas lojas antes de anunciar lançamento, preço ou versão instalada.
+Base documentada: 2.5.0. Confirme a disponibilidade nas lojas antes de anunciar lançamento, preço ou versão instalada.
 
 ## Identidade e materiais
 - Use o logotipo original do site, os ícones oficiais e a cor verde de referência #216C36. Não altere a marca.
-- Use capturas reais e somente com dados fictícios de demonstração. As capturas já existentes podem ser anteriores à versão 2.0.0: confira antes de usar.
+- Use capturas reais e somente com dados fictícios de demonstração. As capturas já existentes podem ser anteriores à versão 2.5.0: confira antes de usar.
 - Os QR Codes deste kit apontam diretamente para as lojas e para o site. Não use QR de doação como link de instalação.
 - Vídeos do YouTube são referências. Use originais fornecidos pelo proprietário ou meios autorizados para edição; não assuma direitos sobre trilhas de terceiros.
 
