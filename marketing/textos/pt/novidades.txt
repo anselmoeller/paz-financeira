@@ -1,1 +1,1 @@
-Paz Financeira 2.5.0: mais fluidez e clareza para organizar sua vida financeira. Sincronização por eventos entre Android e Windows, interface mais limpa, melhorias em backups, segurança, acessibilidade e cálculos financeiros. Gravação e ditado com menos etapas; registro por voz conforme a compatibilidade do aparelho.
+Na versão 3.0, use todas as ferramentas, faça backups manuais ou automáticos e restaure quantas vezes precisar. Sincronize Android e Windows pela rede local. Melhoramos a conferência dos arquivos e atualizamos a ajuda e o manual em PDF.

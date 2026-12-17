@@ -1,39 +1,23 @@
-Comprenez où va votre argent, organisez vos factures et préparez le mois suivant avec plus de clarté. Paz Financeira réunit la gestion des finances personnelles, le suivi des dépenses et des revenus ainsi que l’organisation quotidienne dans une seule application.
+Combien pouvez-vous encore dépenser ce mois-ci ?
+Votre salaire vient d’arriver et le solde est rassurant. Mais quelle part est déjà engagée ? Notez vos revenus et vos échéances pour voir ce qui reste à payer avant votre prochain achat.
 
-GÉREZ VOTRE BUDGET PERSONNEL
-• Enregistrez salaire, revenus, dépenses, factures, paiements échelonnés et charges récurrentes.
-• Consultez les montants payés, restant à payer et le solde mensuel estimé.
-• Organisez vos sources de revenus et enregistrez les encaissements.
-• Préparez les prochains mois et conservez des données distinctes par pays et devise.
-• Programmez des rappels, gérez des listes de tâches et prenez des notes personnelles.
+Toutes les fonctions sont gratuites, y compris les sauvegardes manuelles et automatiques, les restaurations illimitées et la synchronisation locale. Sous Android, Pro supprime uniquement la publicité. Windows inclut Pro sans publicité ni achat supplémentaire.
 
-HUIT OUTILS DE PLANIFICATION AVEC PRO
-• Planification des achats : comparez paiement comptant et échelonné et évaluez leur impact sur votre budget.
-• Radar financier : estimez revenus et dépenses sur une période allant jusqu’à 12 mois et repérez les déficits possibles.
-• Diagnostic budgétaire : examinez les revenus engagés, les factures en retard et l’évolution des dépenses.
-• Économies et abonnements : vérifiez les coûts récurrents, les hausses et les éventuels doublons.
-• Saisie rapide : indiquez une dépense ou un revenu par texte ou par voix et vérifiez avant d’enregistrer.
-• Budget familial : organisez revenus, dépenses communes, contributions proportionnelles et objectifs de 2 à 10 personnes. Partagez un récapitulatif protégé en lecture seule.
-• Import de relevés : vérifiez les écritures de fichiers OFX, QFX, CSV et Excel (.xlsx compatible), contrôlez les doublons possibles et rapprochez les écritures avant de les enregistrer.
-• Remboursement des dettes : comparez les durées et les intérêts estimés selon les versements et remboursements supplémentaires.
+Votre mois en trois étapes
+Commencez par une facture. Dans la gestion financière, choisissez le mois et saisissez vos revenus. Ajoutez une dépense avec son montant et son échéance. Une fois réglée, marquez-la comme payée et regardez ce qui reste dû.
 
-PLUS POUR VOTRE QUOTIDIEN
-Pro propose également des graphiques, prévisions financières, objectifs d’épargne, reçus simples et un journal personnel. Les fonctions vocales et de numérisation dépendent de l’appareil et des autorisations.
+Cet achat rentre-t-il dans le budget ?
+Comparez le paiement comptant et le paiement en plusieurs fois. Vérifiez les effets sur les mois à venir et fixez un objectif d’épargne. Simulez différentes possibilités de remboursement.
 
-MOBILE ET PC
-Avec Pro sur les deux appareils, synchronisez les données compatibles entre Android et Windows via le réseau local, sans stockage cloud pour la synchronisation. La version Windows est distribuée séparément.
+Quelles dépenses reviennent ?
+Un petit abonnement passe facilement inaperçu. Consultez les dépenses du mois et le radar financier, puis vérifiez les prélèvements récurrents. Importez un relevé compatible et relisez les opérations avant de les enregistrer. (OFX, QFX, CSV, XLSX)
 
-CONFIDENTIALITÉ ET SAUVEGARDES
-Choisissez l’accès par code PIN et, sur les appareils compatibles, par biométrie. Pro permet de créer des sauvegardes chiffrées. Conservez le PIN d’origine ou le code de récupération en lieu sûr. Les enregistrements audio peuvent être exportés séparément. La version gratuite permet une restauration par installation ; la licence Pro n’est pas transférée par la sauvegarde.
+Du téléphone à l’ordinateur
+Sur le même réseau privé, ouvrez la synchronisation sur les deux appareils. Créez le QR code sous Windows, scannez-le sous Android et comparez les six chiffres avant de valider. Gardez les applications accessibles et déverrouillées. Après une coupure, reconnectez-les et vérifiez l’état avant de refaire une saisie.
 
-Commencez avec les fonctions gratuites d’organisation et découvrez Pro. Sept langues, choix du pays et de la devise sont disponibles. L’application ne réalise pas de transactions bancaires et n’exige pas d’identifiants bancaires pour importer des fichiers de relevés. Les projections sont des estimations, sans garantie de résultat ni remplacement d’un conseil professionnel.
+Avant de changer d’appareil
+Créez une sauvegarde et conservez son code d’origine. Si nécessaire, exportez séparément les enregistrements audio. Restaurez les données avant d’importer les fichiers audio. La synchronisation ne remplace pas une sauvegarde.
 
-[PF250]
-Version de référence 2.5.0 — en préparation. Vérifiez la version disponible dans chaque boutique.
-Interface plus claire, synchronisation par événements, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Parcours vocaux simplifiés selon la compatibilité.
-Commencez gratuitement sur Android ou Windows. Pro est un achat unique par plateforme, sans abonnement mensuel : consultez la boutique officielle.
+Gérez le budget familial, créez des tâches et des rappels, prenez des notes et préparez des reçus simples. Utilisez la saisie rapide par texte ou par la voix sur les appareils compatibles. Sélectionnez ? pour consulter l’aide de l’écran et le manuel PDF.
 
-[PFREF]
-Version de référence 2.5.0. Vérifiez la version disponible dans chaque boutique.
-Paix Financière 2.5.0 : une gestion financière plus fluide et plus claire. Synchronisation par événements entre Android et Windows, interface épurée, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Enregistrement et dictée simplifiés ; saisie vocale selon la compatibilité de l’appareil.
-Commencez gratuitement sur Android ou Windows. Pro est un achat unique par plateforme, sans abonnement mensuel : consultez la boutique officielle.
+L’application organise vos informations. Les simulations dépendent de vos données.

@@ -1,39 +1,23 @@
-Pahami ke mana uang Anda pergi, kelola tagihan, dan rencanakan bulan berikutnya dengan lebih jelas. Paz Financeira menggabungkan pengelolaan keuangan pribadi, pencatatan pengeluaran dan pemasukan, serta pengaturan kegiatan sehari-hari dalam satu aplikasi.
+Berapa yang masih bisa Anda belanjakan bulan ini?
+Gaji sudah masuk dan saldo terlihat cukup. Namun, berapa yang sudah dialokasikan untuk tagihan? Catat pemasukan dan tanggal jatuh tempo agar Anda tahu apa yang belum dibayar sebelum berbelanja lagi.
 
-KELOLA KEUANGAN PRIBADI
-• Catat gaji, pemasukan, pengeluaran, tagihan, cicilan, dan biaya rutin.
-• Lihat jumlah yang sudah dibayar, masih tertunda, serta perkiraan saldo bulanan.
-• Kelola sumber pemasukan dan catat penerimaan dana.
-• Rencanakan bulan mendatang dan pisahkan catatan berdasarkan negara dan mata uang.
-• Atur pengingat, daftar tugas, dan catatan pribadi.
+Semua fitur gratis, termasuk pencadangan manual dan otomatis, pemulihan tanpa batas dan sinkronisasi lokal. Di Android, Pro hanya menghapus iklan. Di Windows, Pro sudah termasuk tanpa iklan atau pembelian tambahan.
 
-DELAPAN ALAT PERENCANAAN DENGAN PRO
-• Rencana belanja: bandingkan pembayaran tunai dan cicilan serta dampaknya pada anggaran.
-• Radar keuangan: perkirakan pemasukan dan pengeluaran hingga 12 bulan dan kenali potensi kekurangan dana.
-• Evaluasi keuangan: tinjau pemasukan yang sudah dialokasikan, tagihan lewat jatuh tempo, dan perubahan pengeluaran.
-• Penghematan dan langganan: tinjau biaya rutin, kenaikan harga, dan kemungkinan tagihan ganda.
-• Pencatatan cepat: masukkan pengeluaran atau pemasukan melalui teks atau suara dan periksa sebelum menyimpan.
-• Anggaran keluarga: rencanakan pemasukan, pengeluaran bersama, kontribusi proporsional, dan target untuk 2 hingga 10 anggota. Bagikan ringkasan terlindungi yang hanya dapat dibaca.
-• Impor mutasi rekening: tinjau catatan dari file OFX, QFX, CSV dan Excel (.xlsx yang kompatibel), periksa kemungkinan duplikasi dan cocokkan catatan sebelum menyimpan.
-• Pelunasan utang: bandingkan perkiraan jangka waktu dan bunga dengan berbagai pembayaran serta pelunasan tambahan.
+Tiga langkah untuk bulan ini
+Mulai dengan satu tagihan. Di pengelolaan keuangan, pilih bulan dan masukkan pemasukan. Tambahkan pengeluaran beserta nominal dan jatuh temponya. Setelah membayar, tandai lunas lalu periksa tagihan yang tersisa.
 
-LEBIH BANYAK UNTUK KESEHARIAN
-Pro juga menyediakan grafik keuangan, proyeksi, target tabungan, kuitansi sederhana, dan jurnal pribadi. Fitur suara dan pemindaian bergantung pada perangkat serta izin yang diberikan.
+Apakah anggaran cukup untuk membeli?
+Bandingkan pembayaran tunai dan cicilan. Lihat dampaknya untuk beberapa bulan ke depan dan tetapkan target tabungan. Gunakan simulasi pelunasan utang untuk membandingkan pilihan.
 
-PONSEL DAN KOMPUTER
-Dengan Pro pada kedua perangkat, sinkronkan catatan yang kompatibel antara Android dan Windows melalui jaringan lokal tanpa penyimpanan cloud untuk sinkronisasi. Versi Windows tersedia secara terpisah.
+Biaya apa yang terus berulang?
+Biaya langganan kecil mudah terlewat. Lihat pengeluaran bulan ini, buka radar keuangan dan tinjau tagihan rutin. Impor laporan transaksi yang didukung dan periksa setiap baris sebelum menyimpan. (OFX, QFX, CSV, XLSX)
 
-PRIVASI DAN CADANGAN
-Gunakan PIN dan autentikasi biometrik pada perangkat yang kompatibel. Pro memungkinkan pembuatan cadangan terenkripsi. Simpan PIN asli atau kode pemulihan di tempat aman. Rekaman audio dapat diekspor secara terpisah. Versi gratis memungkinkan satu kali pemulihan cadangan per instalasi; lisensi Pro tidak ikut dipindahkan melalui cadangan.
+Dari ponsel ke komputer
+Buka sinkronisasi pada kedua perangkat di jaringan pribadi yang sama. Buat kode QR di Windows, pindai dengan Android dan cocokkan enam digit sebelum menyetujui. Pastikan kedua aplikasi aktif dan tidak terkunci. Setelah koneksi terputus, sambungkan kembali dan periksa status sebelum mengulangi entri.
 
-Mulai dengan fitur pengelolaan gratis dan kenali fitur Pro. Tersedia tujuh bahasa serta pilihan negara dan mata uang. Aplikasi tidak melakukan transaksi bank atau meminta kredensial bank untuk impor file mutasi rekening. Proyeksi merupakan perkiraan berdasarkan data Anda, bukan jaminan hasil atau pengganti nasihat profesional.
+Sebelum berganti perangkat
+Buat cadangan dan simpan kode akses yang dipakai saat membuatnya. Ekspor rekaman secara terpisah jika diperlukan. Pulihkan data dahulu, lalu impor audio. Sinkronisasi tidak menggantikan cadangan.
 
-[PF250]
-Versi acuan 2.5.0 — dalam persiapan. Periksa versi yang tersedia di setiap toko.
-Antarmuka lebih jelas, sinkronisasi berbasis peristiwa, perbaikan cadangan, keamanan, aksesibilitas, dan perhitungan keuangan. Alur suara lebih sederhana sesuai kompatibilitas.
-Mulai gratis di Android atau Windows. Pro dibeli sekali pada setiap platform, tanpa biaya bulanan — lihat toko resmi.
+Atur anggaran keluarga, buat tugas dan pengingat, simpan catatan serta buat kuitansi sederhana. Gunakan entri cepat lewat teks atau suara pada perangkat yang mendukungnya. Pilih ? untuk membuka bantuan layar dan panduan PDF.
 
-[PFREF]
-Versi referensi 2.5.0. Periksa versi yang tersedia di setiap toko.
-Ketenangan Finansial 2.5.0: kelola keuangan dengan lebih lancar dan jelas. Sinkronisasi berbasis peristiwa antara Android dan Windows, antarmuka lebih rapi, serta perbaikan cadangan, keamanan, aksesibilitas dan perhitungan keuangan. Perekaman dan dikte lebih praktis; pencatatan suara sesuai kompatibilitas perangkat.
-Mulai gratis di Android atau Windows. Pro dibeli sekali pada setiap platform, tanpa biaya bulanan — lihat toko resmi.
+Aplikasi membantu mengatur informasi. Simulasi bergantung pada data yang Anda masukkan.

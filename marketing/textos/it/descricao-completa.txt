@@ -1,39 +1,23 @@
-Scopri dove va il tuo denaro, organizza le bollette e pianifica il prossimo mese con maggiore chiarezza. Paz Financeira riunisce gestione delle finanze personali, controllo di spese ed entrate e organizzazione quotidiana in un’unica applicazione.
+Quanto puoi ancora spendere questo mese?
+È arrivato lo stipendio e il saldo sembra buono. Ma quanti soldi sono già impegnati? Registra entrate e scadenze per capire cosa resta da pagare prima del prossimo acquisto.
 
-GESTISCI LE TUE FINANZE PERSONALI
-• Registra stipendio, entrate, spese, bollette, rate e costi ricorrenti.
-• Consulta gli importi pagati, quelli ancora da pagare e il saldo mensile stimato.
-• Organizza le fonti di reddito e registra gli incassi ricevuti.
-• Pianifica i mesi successivi e conserva dati distinti per paese e valuta.
-• Imposta promemoria, liste di attività e note personali.
+Tutte le funzioni sono gratuite, compresi i backup manuali e automatici, i ripristini illimitati e la sincronizzazione locale. Su Android, Pro rimuove solo gli annunci. Windows include Pro senza annunci o acquisti aggiuntivi.
 
-OTTO STRUMENTI DI PIANIFICAZIONE CON PRO
-• Pianificazione acquisti: confronta pagamento immediato e rateale e valuta l’impatto sul budget.
-• Radar finanziario: stima entrate e uscite fino a 12 mesi e individua possibili carenze di liquidità.
-• Analisi del bilancio: verifica reddito impegnato, bollette scadute e andamento delle spese.
-• Risparmio e abbonamenti: esamina costi ricorrenti, aumenti e possibili addebiti duplicati.
-• Registrazione rapida: inserisci una spesa o un’entrata tramite testo o voce e verifica prima di salvare.
-• Bilancio familiare: organizza redditi, spese comuni, contributi proporzionali e obiettivi da 2 a 10 componenti. Condividi un riepilogo protetto di sola lettura.
-• Importazione estratti conto: controlla movimenti da file OFX, QFX, CSV ed Excel (.xlsx compatibile), verifica possibili duplicati e riconcilia i dati prima di salvare.
-• Rimborso debiti: confronta durata e interessi stimati con pagamenti diversi e versamenti aggiuntivi.
+Il tuo mese in tre passi
+Inizia da una bolletta. Nel controllo finanziario scegli il mese e inserisci le entrate. Aggiungi una spesa con importo e scadenza. Dopo il pagamento, segnala come pagata e controlla cosa resta da saldare.
 
-PIÙ STRUMENTI PER LA QUOTIDIANITÀ
-Pro offre anche grafici, previsioni finanziarie, obiettivi di risparmio, ricevute semplici e un diario personale. Le funzioni vocali e di scansione dipendono dal dispositivo e dalle autorizzazioni.
+Questo acquisto rientra nel budget?
+Confronta il pagamento in un’unica soluzione con le rate. Valuta l’effetto sui prossimi mesi e fissa un obiettivo di risparmio. Simula diverse opzioni per estinguere i debiti.
 
-SMARTPHONE E PC
-Con Pro su entrambi i dispositivi, sincronizza i dati compatibili tra Android e Windows tramite la rete locale, senza archiviazione cloud per la sincronizzazione. La versione Windows è distribuita separatamente.
+Quali spese si ripetono?
+Un piccolo abbonamento può passare inosservato. Consulta le spese del mese, il radar finanziario e gli addebiti ricorrenti. Importa un estratto conto compatibile e verifica i movimenti prima di salvarli. (OFX, QFX, CSV, XLSX)
 
-PRIVACY E BACKUP
-Scegli l’accesso con PIN e, sui dispositivi compatibili, autenticazione biometrica. Pro permette di creare backup cifrati. Conserva al sicuro il PIN originale o il codice di recupero. Le registrazioni audio possono essere esportate separatamente. La versione gratuita consente un ripristino per installazione; la licenza Pro non viene trasferita tramite backup.
+Dal telefono al computer
+Apri la sincronizzazione su entrambi i dispositivi collegati alla stessa rete privata. Genera il codice QR su Windows, scansionalo su Android e confronta le sei cifre prima di autorizzare. Mantieni le app disponibili e sbloccate. Se la rete si interrompe, riconnettiti e controlla lo stato prima di ripetere un inserimento.
 
-Inizia con gli strumenti gratuiti di organizzazione e scopri Pro. Sono disponibili sette lingue e la scelta di paese e valuta. L’app non effettua transazioni bancarie e non richiede credenziali bancarie per importare file di estratti conto. Le proiezioni sono stime basate sui dati inseriti, non garanzie di risultato né sostituti di una consulenza professionale.
+Prima di cambiare dispositivo
+Crea un backup e conserva le credenziali originali. Se necessario esporta le registrazioni separatamente. Ripristina prima i dati e poi importa i file audio. La sincronizzazione non sostituisce un backup.
 
-[PF250]
-Versione di riferimento 2.5.0 — in preparazione. Verifica la versione disponibile in ciascuno store.
-Interfaccia più chiara, sincronizzazione per eventi, miglioramenti a backup, sicurezza, accessibilità e calcoli finanziari. Flussi vocali semplificati secondo compatibilità.
-Inizia gratis su Android o Windows. Pro è un acquisto unico per piattaforma, senza canone mensile: consulta lo store ufficiale.
+Organizza il bilancio familiare, crea attività e promemoria, prendi appunti e prepara ricevute semplici. Usa l’inserimento rapido tramite testo o voce sui dispositivi compatibili. Seleziona ? per consultare la guida della schermata e il manuale PDF.
 
-[PFREF]
-Versione di riferimento 2.5.0. Verifica la versione disponibile in ogni store.
-Serenità Finanziaria 2.5.0: organizza le finanze con maggiore fluidità e chiarezza. Sincronizzazione per eventi tra Android e Windows, interfaccia più pulita, miglioramenti a backup, sicurezza, accessibilità e calcoli. Registrazione e dettatura semplificate; inserimento vocale secondo la compatibilità del dispositivo.
-Inizia gratis su Android o Windows. Pro è un acquisto unico per piattaforma, senza canone mensile: consulta lo store ufficiale.
+L’app aiuta a organizzare le informazioni. Le simulazioni dipendono dai dati che inserisci.

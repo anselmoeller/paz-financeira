@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "versao_documentada": "2.5.0",
+  "versao_documentada": "3.0.0",
   "central": "https://anselmoeller.github.io/paz-financeira/marketing/",
   "links": {
     "site": "https://anselmoeller.github.io/paz-financeira/",
@@ -395,5 +395,63 @@
   "inventario_funcional": "https://anselmoeller.github.io/paz-financeira/marketing/inventario-funcional.json",
   "guia_editorial": "https://anselmoeller.github.io/paz-financeira/marketing/orientacoes-editoriais.txt",
   "pautas": "https://anselmoeller.github.io/paz-financeira/marketing/ideias-de-conteudo.txt",
-  "pendencias": "https://anselmoeller.github.io/paz-financeira/marketing/materiais-pendentes.txt"
+  "pendencias": "https://anselmoeller.github.io/paz-financeira/marketing/materiais-pendentes.txt",
+  "paginas": {
+    "pt": {
+      "home": "https://anselmoeller.github.io/paz-financeira/",
+      "features": "https://anselmoeller.github.io/paz-financeira/recursos/",
+      "media": "https://anselmoeller.github.io/paz-financeira/marketing/",
+      "privacy": "https://anselmoeller.github.io/mymoney-privacidade/",
+      "how": "https://anselmoeller.github.io/paz-financeira/como-usar/",
+      "video": "https://anselmoeller.github.io/paz-financeira/video/"
+    },
+    "en": {
+      "home": "https://anselmoeller.github.io/paz-financeira/en/",
+      "features": "https://anselmoeller.github.io/paz-financeira/recursos/en/",
+      "media": "https://anselmoeller.github.io/paz-financeira/marketing/en/",
+      "privacy": "https://anselmoeller.github.io/mymoney-privacidade/en/",
+      "how": "https://anselmoeller.github.io/paz-financeira/como-usar/en/",
+      "video": "https://anselmoeller.github.io/paz-financeira/en/video/"
+    },
+    "es": {
+      "home": "https://anselmoeller.github.io/paz-financeira/es/",
+      "features": "https://anselmoeller.github.io/paz-financeira/recursos/es/",
+      "media": "https://anselmoeller.github.io/paz-financeira/marketing/es/",
+      "privacy": "https://anselmoeller.github.io/mymoney-privacidade/es/",
+      "how": "https://anselmoeller.github.io/paz-financeira/como-usar/es/",
+      "video": "https://anselmoeller.github.io/paz-financeira/es/video/"
+    },
+    "fr": {
+      "home": "https://anselmoeller.github.io/paz-financeira/fr/",
+      "features": "https://anselmoeller.github.io/paz-financeira/recursos/fr/",
+      "media": "https://anselmoeller.github.io/paz-financeira/marketing/fr/",
+      "privacy": "https://anselmoeller.github.io/mymoney-privacidade/fr/",
+      "how": "https://anselmoeller.github.io/paz-financeira/como-usar/fr/",
+      "video": "https://anselmoeller.github.io/paz-financeira/fr/video/"
+    },
+    "de": {
+      "home": "https://anselmoeller.github.io/paz-financeira/de/",
+      "features": "https://anselmoeller.github.io/paz-financeira/recursos/de/",
+      "media": "https://anselmoeller.github.io/paz-financeira/marketing/de/",
+      "privacy": "https://anselmoeller.github.io/mymoney-privacidade/de/",
+      "how": "https://anselmoeller.github.io/paz-financeira/como-usar/de/",
+      "video": "https://anselmoeller.github.io/paz-financeira/de/video/"
+    },
+    "id": {
+      "home": "https://anselmoeller.github.io/paz-financeira/id/",
+      "features": "https://anselmoeller.github.io/paz-financeira/recursos/id/",
+      "media": "https://anselmoeller.github.io/paz-financeira/marketing/id/",
+      "privacy": "https://anselmoeller.github.io/mymoney-privacidade/id/",
+      "how": "https://anselmoeller.github.io/paz-financeira/como-usar/id/",
+      "video": "https://anselmoeller.github.io/paz-financeira/id/video/"
+    },
+    "it": {
+      "home": "https://anselmoeller.github.io/paz-financeira/it/",
+      "features": "https://anselmoeller.github.io/paz-financeira/recursos/it/",
+      "media": "https://anselmoeller.github.io/paz-financeira/marketing/it/",
+      "privacy": "https://anselmoeller.github.io/mymoney-privacidade/it/",
+      "how": "https://anselmoeller.github.io/paz-financeira/como-usar/it/",
+      "video": "https://anselmoeller.github.io/paz-financeira/it/video/"
+    }
+  }
 }

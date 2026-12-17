@@ -3,7 +3,7 @@
 Não há capturas novas das ferramentas nem vídeos originais neste pacote. Use as imagens públicas existentes somente após verificar que não contêm dados pessoais e que a interface corresponde ao conteúdo.
 
 ## Capturas reais (Android e Windows)
-Para cada plataforma, registre as oito ferramentas Pro, o menu principal, controle financeiro, renda, poupança, tarefas, anotações, recibos, backups, sincronização e configurações. Use um banco fictício, sem nomes reais, PINs, códigos de pareamento, e-mails, chaves ou extratos pessoais.
+Para cada plataforma, registre as oito ferramentas financeiras, o menu principal, controle financeiro, renda, poupança, tarefas, anotações, recibos, backups, sincronização e configurações. Use um banco fictício, sem nomes reais, PINs, códigos de pareamento, e-mails, chaves ou extratos pessoais.
 
 Sugestão de nomes: `android-pt-planejar-compras.png`, `windows-pt-planejar-compras.png`. PNG original sem molduras, sem recortar informações essenciais; capturas verticais do celular em resolução nativa e capturas do Windows em resolução legível. Registre versão, plataforma, idioma e data em uma ficha de acompanhamento.
 

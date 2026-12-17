@@ -1,1 +1,1 @@
-Finanzielle Ruhe 2.5.0: Finanzen übersichtlicher und flüssiger organisieren. Ereignisgesteuerte Android–Windows-Synchronisierung, klarere Oberfläche, verbesserte Backups, Sicherheit, Barrierefreiheit und Finanzberechnungen. Weniger Schritte bei Aufnahme und Diktat; Spracheingabe abhängig vom Gerät.
+Mit Version 3.0 nutzen Sie alle Werkzeuge, sichern Daten manuell oder automatisch und stellen sie beliebig oft wieder her. Synchronisieren Sie Android und Windows im lokalen Netz. Dateiprüfung, Hilfe und PDF-Handbuch wurden verbessert.

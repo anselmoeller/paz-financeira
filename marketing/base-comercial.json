@@ -1,5 +1,5 @@
 {
-  "versao_documentada": "2.5.0",
+  "versao_documentada": "3.0.0",
   "publicacao_nas_lojas": "Consulte a versao efetivamente disponivel nas lojas oficiais.",
   "links": {
     "site": "https://anselmoeller.github.io/paz-financeira/",
@@ -113,7 +113,7 @@
       "id": "planejar-compras",
       "nome": "Planejar compras",
       "descricao": "Compare pagamento à vista e parcelado e avalie o impacto no orçamento.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -123,7 +123,7 @@
       "id": "radar-financeiro",
       "nome": "Radar financeiro",
       "descricao": "Estime receitas e despesas por até 12 meses e identifique possíveis déficits.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -133,7 +133,7 @@
       "id": "diagnostico-financeiro",
       "nome": "Diagnóstico financeiro",
       "descricao": "Revise renda comprometida, contas vencidas e evolução dos gastos.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -143,7 +143,7 @@
       "id": "economia-assinaturas",
       "nome": "Economia e assinaturas",
       "descricao": "Revise custos recorrentes, aumentos e possíveis cobranças repetidas.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -153,7 +153,7 @@
       "id": "registro-rapido",
       "nome": "Registro rápido",
       "descricao": "Registre por texto ou voz e confira as informações antes de salvar; voz depende do dispositivo e das permissões.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -163,7 +163,7 @@
       "id": "planejamento-familiar",
       "nome": "Planejamento familiar",
       "descricao": "Organize rendas, despesas comuns, contribuições e metas de 2 a 10 integrantes; compartilhamento de resumo protegido somente para leitura.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -173,7 +173,7 @@
       "id": "importar-extratos",
       "nome": "Importar extratos",
       "descricao": "Revise arquivos OFX, QFX, CSV e Excel compatíveis antes de salvar; sem conexão bancária automática.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -183,7 +183,7 @@
       "id": "quitacao-dividas",
       "nome": "Quitação de dívidas",
       "descricao": "Simule prazos e juros com pagamentos e antecipações; resultados são estimativas.",
-      "modalidade": "Pro",
+      "modalidade": "Incluída nas duas plataformas",
       "plataformas": [
         "Android",
         "Windows"
@@ -191,54 +191,61 @@
     }
   ],
   "regras": [
-    "Licenças Pro por plataforma; consultar preço na loja.",
-    "Sincronização LAN requer Pro nos dois dispositivos, autorização e versões compatíveis. Não usa nuvem para transferir os registros.",
-    "A criação de backup é Pro. Android Free pode restaurar uma vez por instalação; no Windows restauração é Pro. Licença não é transferida por backup.",
+    "Todos os recursos estão disponíveis gratuitamente, inclusive backups manuais e automáticos, restaurações ilimitadas e sincronização local. No Android, a compra Pro serve apenas para remover anúncios. No Windows, a edição Pro já vem incluída, sem anúncios nem compra adicional.",
+    "A doação por Pix é voluntária. Confira o destinatário no seu banco. A instituição financeira processa o pagamento conforme a própria política. Doar não remove anúncios nem libera recursos.",
+    "Na mesma rede privada, abra a sincronização nos dois aparelhos. Gere o QR no Windows, leia no Android e compare os seis dígitos antes de autorizar. Mantenha os apps disponíveis e desbloqueados. Se a rede cair, reconecte os dois e confira o estado antes de repetir um lançamento.",
     "Câmera, voz e biometria dependem de hardware e permissões.",
     "Simulações não garantem resultados.",
     "Confirme detalhes por plataforma no manual antes de divulgar."
   ],
-  "atualizacao_250": {
-    "pt": {
-      "situacao": "Versão de referência 2.5.0. Confira a versão disponível em cada loja.",
-      "novidades": "Interface mais clara, sincronização por eventos, melhorias de backup, segurança, acessibilidade e cálculos financeiros. Fluxos de voz simplificados, conforme compatibilidade do dispositivo."
-    },
-    "en": {
-      "situacao": "Reference version 2.5.0. Check the version available in each store.",
-      "novidades": "Clearer interface, event-driven sync, improved backups, security, accessibility and financial calculations. Simplified voice flows, subject to device compatibility."
-    },
-    "es": {
-      "situacao": "Versión de referencia 2.5.0. Consulta la versión disponible en cada tienda.",
-      "novidades": "Interfaz más clara, sincronización por eventos y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Flujos de voz simplificados según compatibilidad."
-    },
-    "fr": {
-      "situacao": "Version de référence 2.5.0. Vérifiez la version disponible dans chaque boutique.",
-      "novidades": "Interface plus claire, synchronisation par événements, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Parcours vocaux simplifiés selon la compatibilité."
-    },
-    "de": {
-      "situacao": "Referenzversion 2.5.0. Prüfen Sie die verfügbare Version im jeweiligen Store.",
-      "novidades": "Übersichtlichere Oberfläche, ereignisgesteuerte Synchronisierung, verbesserte Sicherungen, Sicherheit, Barrierefreiheit und Finanzberechnungen. Vereinfachte Sprachabläufe je nach Kompatibilität."
-    },
-    "it": {
-      "situacao": "Versione di riferimento 2.5.0. Verifica la versione disponibile in ogni store.",
-      "novidades": "Interfaccia più chiara, sincronizzazione per eventi, miglioramenti a backup, sicurezza, accessibilità e calcoli finanziari. Flussi vocali semplificati secondo compatibilità."
-    },
-    "id": {
-      "situacao": "Versi referensi 2.5.0. Periksa versi yang tersedia di setiap toko.",
-      "novidades": "Antarmuka lebih jelas, sinkronisasi berbasis peristiwa, perbaikan cadangan, keamanan, aksesibilitas, dan perhitungan keuangan. Alur suara lebih sederhana sesuai kompatibilitas."
+  "versao_conteudo_revisado": "3.0.0",
+  "ultima_atualizacao": {
+    "versao": "3.0.0",
+    "novidades": {
+      "pt": "Na versão 3.0, use todas as ferramentas, faça backups manuais ou automáticos e restaure quantas vezes precisar. Sincronize Android e Windows pela rede local. Melhoramos a conferência dos arquivos e atualizamos a ajuda e o manual em PDF.",
+      "en": "In 3.0, use every tool, make manual or automatic backups and restore as often as needed. Sync Android and Windows on your local network. We improved file checks and updated help and the PDF manual.",
+      "es": "En la versión 3.0 puedes usar todas las herramientas, crear copias manuales o automáticas y restaurarlas cuantas veces necesites. Sincroniza Android y Windows en la red local. Mejoramos la verificación de archivos, la ayuda y el manual en PDF.",
+      "fr": "Avec la version 3.0, utilisez tous les outils, créez des sauvegardes manuelles ou automatiques et restaurez-les à volonté. Synchronisez Android et Windows sur le réseau local. La vérification des fichiers, l’aide et le manuel PDF ont été améliorés.",
+      "de": "Mit Version 3.0 nutzen Sie alle Werkzeuge, sichern Daten manuell oder automatisch und stellen sie beliebig oft wieder her. Synchronisieren Sie Android und Windows im lokalen Netz. Dateiprüfung, Hilfe und PDF-Handbuch wurden verbessert.",
+      "id": "Di versi 3.0, gunakan semua fitur, buat cadangan manual atau otomatis dan pulihkan sesering yang diperlukan. Sinkronkan Android dan Windows melalui jaringan lokal. Pemeriksaan berkas, bantuan dan panduan PDF telah diperbarui.",
+      "it": "Con la versione 3.0 usa tutti gli strumenti, crea backup manuali o automatici e ripristinali quando vuoi. Sincronizza Android e Windows sulla rete locale. Abbiamo migliorato la verifica dei file, la guida e il manuale PDF."
     }
   },
-  "versao_conteudo_revisado": "2.5.0",
-  "ultima_atualizacao": {
-    "versao": "2.5.0",
-    "novidades": {
-      "pt": "Paz Financeira 2.5.0: mais fluidez e clareza para organizar sua vida financeira. Sincronização por eventos entre Android e Windows, interface mais limpa, melhorias em backups, segurança, acessibilidade e cálculos financeiros. Gravação e ditado com menos etapas; registro por voz conforme a compatibilidade do aparelho.",
-      "en": "Financial Peace 2.5.0: a smoother, clearer way to organize your finances. Event-driven Android–Windows sync, a cleaner interface, improved backups, security, accessibility and financial calculations. Fewer steps for recording and dictation; voice entry depends on device compatibility.",
-      "es": "Paz Financiera 2.5.0: más fluidez y claridad para organizar tus finanzas. Sincronización por eventos entre Android y Windows, interfaz más limpia y mejoras de copias, seguridad, accesibilidad y cálculos financieros. Grabación y dictado con menos pasos; registro por voz según la compatibilidad del dispositivo.",
-      "fr": "Paix Financière 2.5.0 : une gestion financière plus fluide et plus claire. Synchronisation par événements entre Android et Windows, interface épurée, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Enregistrement et dictée simplifiés ; saisie vocale selon la compatibilité de l’appareil.",
-      "de": "Finanzielle Ruhe 2.5.0: Finanzen übersichtlicher und flüssiger organisieren. Ereignisgesteuerte Android–Windows-Synchronisierung, klarere Oberfläche, verbesserte Backups, Sicherheit, Barrierefreiheit und Finanzberechnungen. Weniger Schritte bei Aufnahme und Diktat; Spracheingabe abhängig vom Gerät.",
-      "it": "Serenità Finanziaria 2.5.0: organizza le finanze con maggiore fluidità e chiarezza. Sincronizzazione per eventi tra Android e Windows, interfaccia più pulita, miglioramenti a backup, sicurezza, accessibilità e calcoli. Registrazione e dettatura semplificate; inserimento vocale secondo la compatibilità del dispositivo.",
-      "id": "Ketenangan Finansial 2.5.0: kelola keuangan dengan lebih lancar dan jelas. Sinkronisasi berbasis peristiwa antara Android dan Windows, antarmuka lebih rapi, serta perbaikan cadangan, keamanan, aksesibilitas dan perhitungan keuangan. Perekaman dan dikte lebih praktis; pencatatan suara sesuai kompatibilitas perangkat."
+  "atualizacao_300": {
+    "pt": {
+      "situacao": "Verifique a versão disponível em cada loja. As telas dos vídeos podem ser de versões anteriores.",
+      "novidades": "Na versão 3.0, use todas as ferramentas, faça backups manuais ou automáticos e restaure quantas vezes precisar. Sincronize Android e Windows pela rede local. Melhoramos a conferência dos arquivos e atualizamos a ajuda e o manual em PDF.",
+      "acesso": "Todos os recursos estão disponíveis gratuitamente, inclusive backups manuais e automáticos, restaurações ilimitadas e sincronização local. No Android, a compra Pro serve apenas para remover anúncios. No Windows, a edição Pro já vem incluída, sem anúncios nem compra adicional."
+    },
+    "en": {
+      "situacao": "Check the version available in each store. Videos may show earlier versions.",
+      "novidades": "In 3.0, use every tool, make manual or automatic backups and restore as often as needed. Sync Android and Windows on your local network. We improved file checks and updated help and the PDF manual.",
+      "acesso": "All features are free to use, including manual and automatic backups, unlimited restores and local sync. On Android, Pro only removes ads. Windows includes Pro with no ads or extra purchase."
+    },
+    "es": {
+      "situacao": "Consulta la versión disponible en cada tienda. Los videos pueden mostrar versiones anteriores.",
+      "novidades": "En la versión 3.0 puedes usar todas las herramientas, crear copias manuales o automáticas y restaurarlas cuantas veces necesites. Sincroniza Android y Windows en la red local. Mejoramos la verificación de archivos, la ayuda y el manual en PDF.",
+      "acesso": "Todas las funciones son gratuitas, incluidas las copias manuales y automáticas, las restauraciones ilimitadas y la sincronización local. En Android, Pro solo quita los anuncios. Windows incluye Pro sin anuncios ni compras adicionales."
+    },
+    "fr": {
+      "situacao": "Vérifiez la version disponible dans chaque boutique. Les vidéos peuvent montrer des versions antérieures.",
+      "novidades": "Avec la version 3.0, utilisez tous les outils, créez des sauvegardes manuelles ou automatiques et restaurez-les à volonté. Synchronisez Android et Windows sur le réseau local. La vérification des fichiers, l’aide et le manuel PDF ont été améliorés.",
+      "acesso": "Toutes les fonctions sont gratuites, y compris les sauvegardes manuelles et automatiques, les restaurations illimitées et la synchronisation locale. Sous Android, Pro supprime uniquement la publicité. Windows inclut Pro sans publicité ni achat supplémentaire."
+    },
+    "de": {
+      "situacao": "Prüfen Sie die verfügbare Version im jeweiligen Store. Videos können frühere Versionen zeigen.",
+      "novidades": "Mit Version 3.0 nutzen Sie alle Werkzeuge, sichern Daten manuell oder automatisch und stellen sie beliebig oft wieder her. Synchronisieren Sie Android und Windows im lokalen Netz. Dateiprüfung, Hilfe und PDF-Handbuch wurden verbessert.",
+      "acesso": "Alle Funktionen sind kostenlos, auch manuelle und automatische Sicherungen, unbegrenzte Wiederherstellungen und lokale Synchronisierung. Unter Android entfernt Pro nur die Werbung. Unter Windows ist Pro ohne Werbung und Zusatzkauf enthalten."
+    },
+    "id": {
+      "situacao": "Periksa versi di setiap toko. Video mungkin menampilkan versi terdahulu.",
+      "novidades": "Di versi 3.0, gunakan semua fitur, buat cadangan manual atau otomatis dan pulihkan sesering yang diperlukan. Sinkronkan Android dan Windows melalui jaringan lokal. Pemeriksaan berkas, bantuan dan panduan PDF telah diperbarui.",
+      "acesso": "Semua fitur gratis, termasuk pencadangan manual dan otomatis, pemulihan tanpa batas dan sinkronisasi lokal. Di Android, Pro hanya menghapus iklan. Di Windows, Pro sudah termasuk tanpa iklan atau pembelian tambahan."
+    },
+    "it": {
+      "situacao": "Verifica la versione disponibile in ciascuno store. I video possono mostrare versioni precedenti.",
+      "novidades": "Con la versione 3.0 usa tutti gli strumenti, crea backup manuali o automatici e ripristinali quando vuoi. Sincronizza Android e Windows sulla rete locale. Abbiamo migliorato la verifica dei file, la guida e il manuale PDF.",
+      "acesso": "Tutte le funzioni sono gratuite, compresi i backup manuali e automatici, i ripristini illimitati e la sincronizzazione locale. Su Android, Pro rimuove solo gli annunci. Windows include Pro senza annunci o acquisti aggiuntivi."
     }
   }
 }

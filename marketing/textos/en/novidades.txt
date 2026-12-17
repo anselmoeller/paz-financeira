@@ -1,1 +1,1 @@
-Financial Peace 2.5.0: a smoother, clearer way to organize your finances. Event-driven Android–Windows sync, a cleaner interface, improved backups, security, accessibility and financial calculations. Fewer steps for recording and dictation; voice entry depends on device compatibility.
+In 3.0, use every tool, make manual or automatic backups and restore as often as needed. Sync Android and Windows on your local network. We improved file checks and updated help and the PDF manual.

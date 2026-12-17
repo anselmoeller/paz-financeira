@@ -1,1 +1,1 @@
-Paix Financière 2.5.0 : une gestion financière plus fluide et plus claire. Synchronisation par événements entre Android et Windows, interface épurée, améliorations des sauvegardes, de la sécurité, de l’accessibilité et des calculs. Enregistrement et dictée simplifiés ; saisie vocale selon la compatibilité de l’appareil.
+Avec la version 3.0, utilisez tous les outils, créez des sauvegardes manuelles ou automatiques et restaurez-les à volonté. Synchronisez Android et Windows sur le réseau local. La vérification des fichiers, l’aide et le manuel PDF ont été améliorés.

@@ -1,1 +1,1 @@
-Ketenangan Finansial 2.5.0: kelola keuangan dengan lebih lancar dan jelas. Sinkronisasi berbasis peristiwa antara Android dan Windows, antarmuka lebih rapi, serta perbaikan cadangan, keamanan, aksesibilitas dan perhitungan keuangan. Perekaman dan dikte lebih praktis; pencatatan suara sesuai kompatibilitas perangkat.
+Di versi 3.0, gunakan semua fitur, buat cadangan manual atau otomatis dan pulihkan sesering yang diperlukan. Sinkronkan Android dan Windows melalui jaringan lokal. Pemeriksaan berkas, bantuan dan panduan PDF telah diperbarui.

@@ -1,41 +1,23 @@
-Entenda para onde vai seu dinheiro, organize suas contas e planeje o próximo mês com mais clareza. O Paz Financeira reúne controle financeiro, receitas, despesas e organização pessoal em um único aplicativo. Acompanhe seus compromissos, evite esquecer vencimentos e tome decisões com base nos seus próprios registros.
+Quanto ainda dá para gastar este mês?
+O salário caiu. Você pagou algumas contas e o saldo parece bom. Mas quanto já tem destino certo? Registre a renda e os vencimentos para enxergar o que ainda falta pagar antes de decidir a próxima compra.
 
-CONTROLE SUAS FINANÇAS PESSOAIS
-• Cadastre salário, receitas, despesas, contas a pagar, parcelas e cobranças recorrentes.
-• Acompanhe pagamentos, valores pendentes e saldo estimado de cada mês.
-• Organize fontes de renda e registre os recebimentos.
-• Planeje os próximos meses e mantenha seus registros separados por país e moeda.
-• Configure lembretes, organize tarefas e crie anotações pessoais.
+Todos os recursos estão disponíveis gratuitamente, inclusive backups manuais e automáticos, restaurações ilimitadas e sincronização local. No Android, a compra Pro serve apenas para remover anúncios. No Windows, a edição Pro já vem incluída, sem anúncios nem compra adicional.
 
-PAZ FINANCEIRA PRO: PLANEJE ALÉM DO MÊS ATUAL
-Oito ferramentas de planejamento ajudam a transformar registros em informações úteis:
-• Planejar compras: compare pagamento à vista e parcelado e avalie o impacto no orçamento.
-• Radar financeiro: projete receitas e despesas por até 12 meses e identifique possíveis déficits.
-• Diagnóstico financeiro: analise renda comprometida, contas vencidas e evolução dos gastos.
-• Economia e assinaturas: revise custos recorrentes, aumentos e possíveis cobranças repetidas.
-• Registro rápido: informe uma despesa ou receita por texto ou voz e confira antes de salvar.
-• Planejamento familiar: organize rendas, despesas comuns, contribuições proporcionais e metas de 2 a 10 integrantes. Compartilhe um resumo protegido, somente para leitura.
-• Importar extratos: revise registros de arquivos OFX, QFX, CSV e Excel (.xlsx compatível), confira possíveis duplicidades e concilie lançamentos antes de salvar.
-• Quitação de dívidas: simule prazos e juros com diferentes pagamentos e antecipações.
+Seu mês em três passos
+Comece por uma conta real. No Controle Financeiro, escolha o mês e informe a renda. Adicione uma despesa com valor e vencimento. Quando pagar, marque a conta e confira o que ainda está em aberto.
 
-MAIS RECURSOS PARA SUA ROTINA
-Com Pro, acompanhe gráficos, previsões financeiras e metas de poupança, emita recibos e utilize o diário Minha História. A disponibilidade de funções de voz e digitalização depende do aparelho e das permissões concedidas.
+Uma compra cabe no orçamento?
+Compare o preço à vista com as parcelas. Confira como a compra afetaria os próximos meses e defina uma meta para guardar dinheiro. Use as simulações de dívidas para comparar alternativas.
 
-CELULAR E COMPUTADOR
-Com Pro nos dois dispositivos, sincronize registros compatíveis entre Android e Windows pela rede local, sem usar armazenamento em nuvem para a sincronização. A versão Windows é distribuída separadamente.
+Quais gastos se repetem?
+Uma assinatura pequena pode passar despercebida. Veja os gastos do mês, consulte o radar financeiro e revise as cobranças recorrentes. Importe um extrato compatível e confira as linhas antes de salvar. (OFX, QFX, CSV, XLSX)
 
-PRIVACIDADE E BACKUPS
-Escolha acesso com PIN e, em aparelhos compatíveis, biometria. O Pro permite criar backups criptografados. Guarde o PIN usado na criação ou o código de recuperação em local seguro. Gravações de áudio podem ser exportadas separadamente. A versão gratuita permite restaurar um backup uma vez por instalação; a licença Pro não é transferida pelo backup.
+Do celular para o computador
+Na mesma rede privada, abra a sincronização nos dois aparelhos. Gere o QR no Windows, leia no Android e compare os seis dígitos antes de autorizar. Mantenha os apps disponíveis e desbloqueados. Se a rede cair, reconecte os dois e confira o estado antes de repetir um lançamento.
 
-SEU PLANEJAMENTO, SUAS ESCOLHAS
-Comece com as funções gratuitas de organização e conheça as ferramentas Pro. O aplicativo oferece sete idiomas e seleção de país e moeda. Não realiza transações bancárias nem exige credenciais bancárias para importar extratos. Projeções e simulações são estimativas baseadas nos dados informados; não garantem resultados nem substituem orientação profissional.
+Antes de trocar de aparelho
+Crie um backup e guarde a credencial usada na criação. Se precisar das gravações, exporte os áudios separadamente. Restaure primeiro os dados e depois importe os áudios. Sincronizar não substitui um backup.
 
-[PF250]
-Versão de referência 2.5.0 — em preparação. Confira a versão disponível em cada loja.
-Interface mais clara, sincronização por eventos, melhorias de backup, segurança, acessibilidade e cálculos financeiros. Fluxos de voz simplificados, conforme compatibilidade do dispositivo.
-Comece gratuitamente no Android ou no Windows. O Pro é compra única em cada plataforma, sem mensalidade — confira na loja oficial.
+Organize a rotina da família, crie tarefas e lembretes, guarde anotações e prepare recibos simples. Use o registro rápido por texto ou, em aparelhos compatíveis, por voz. Toque em ? para ver as instruções da tela e baixar o manual em PDF.
 
-[PFREF]
-Versão de referência 2.5.0. Confira a versão disponível em cada loja.
-Paz Financeira 2.5.0: mais fluidez e clareza para organizar sua vida financeira. Sincronização por eventos entre Android e Windows, interface mais limpa, melhorias em backups, segurança, acessibilidade e cálculos financeiros. Gravação e ditado com menos etapas; registro por voz conforme a compatibilidade do aparelho.
-Comece gratuitamente no Android ou no Windows. O Pro é compra única em cada plataforma, sem mensalidade — confira na loja oficial.
+O aplicativo ajuda a organizar informações. As simulações dependem dos dados que você inserir.

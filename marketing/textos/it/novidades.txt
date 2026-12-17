@@ -1,1 +1,1 @@
-Serenità Finanziaria 2.5.0: organizza le finanze con maggiore fluidità e chiarezza. Sincronizzazione per eventi tra Android e Windows, interfaccia più pulita, miglioramenti a backup, sicurezza, accessibilità e calcoli. Registrazione e dettatura semplificate; inserimento vocale secondo la compatibilità del dispositivo.
+Con la versione 3.0 usa tutti gli strumenti, crea backup manuali o automatici e ripristinali quando vuoi. Sincronizza Android e Windows sulla rete locale. Abbiamo migliorato la verifica dei file, la guida e il manuale PDF.

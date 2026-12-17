@@ -1,39 +1,23 @@
-Wissen Sie, wohin Ihr Geld fließt? Mit Paz Financeira organisieren Sie Ihre persönlichen Finanzen, behalten Rechnungen im Blick und planen den nächsten Monat mit mehr Klarheit. Das digitale Haushaltsbuch verbindet Ausgaben, Einnahmen und persönliche Organisation in einer App.
+Wie viel können Sie diesen Monat noch ausgeben?
+Das Gehalt ist da und der Kontostand sieht gut aus. Aber wie viel davon ist schon verplant? Tragen Sie Einnahmen und Fälligkeiten ein. So sehen Sie vor dem nächsten Kauf, was noch zu zahlen ist.
 
-IHRE FINANZEN IM ÜBERBLICK
-• Erfassen Sie Gehalt, Einnahmen, Ausgaben, Rechnungen, Raten und wiederkehrende Kosten.
-• Sehen Sie bezahlte und offene Beträge sowie den geschätzten Monatssaldo.
-• Verwalten Sie Einkommensquellen und dokumentieren Sie Zahlungseingänge.
-• Planen Sie kommende Monate und führen Sie getrennte Datenbestände nach Land und Währung.
-• Nutzen Sie Erinnerungen, Aufgabenlisten und persönliche Notizen.
+Alle Funktionen sind kostenlos, auch manuelle und automatische Sicherungen, unbegrenzte Wiederherstellungen und lokale Synchronisierung. Unter Android entfernt Pro nur die Werbung. Unter Windows ist Pro ohne Werbung und Zusatzkauf enthalten.
 
-ACHT PLANUNGSWERKZEUGE MIT PRO
-• Kaufplanung: vergleichen Sie Sofortzahlung und Ratenzahlung und prüfen Sie die Folgen für Ihr Budget.
-• Finanzradar: schätzen Sie Einnahmen und Ausgaben für bis zu zwölf Monate und erkennen Sie mögliche Engpässe.
-• Budgetanalyse: prüfen Sie gebundenes Einkommen, überfällige Rechnungen und Ausgabenentwicklung.
-• Sparpotenziale und Abos: überprüfen Sie laufende Kosten, Preissteigerungen und mögliche Doppelbuchungen.
-• Schnellerfassung: geben Sie Ausgaben oder Einnahmen per Text oder Sprache ein und prüfen Sie die Angaben vor dem Speichern.
-• Familienbudget: planen Sie Einkommen, gemeinsame Ausgaben, anteilige Beiträge und Ziele für zwei bis zehn Personen. Teilen Sie eine geschützte Zusammenfassung zum Lesen.
-• Kontoauszugsimport: prüfen Sie Buchungen aus OFX, QFX, CSV und kompatiblen Excel-Dateien (.xlsx), gleichen Sie Einträge ab und kontrollieren Sie mögliche Duplikate.
-• Schuldentilgung: vergleichen Sie Laufzeiten und Zinskosten bei unterschiedlichen Zahlungen und Sondertilgungen.
+Ihr Monat in drei Schritten
+Beginnen Sie mit einer Rechnung. Wählen Sie in der Finanzverwaltung den Monat und geben Sie Ihre Einnahmen ein. Erfassen Sie Betrag und Fälligkeit einer Ausgabe. Markieren Sie die Rechnung nach der Zahlung als bezahlt und prüfen Sie die offenen Posten.
 
-MEHR FÜR DEN ALLTAG
-Pro bietet außerdem Finanzdiagramme, Prognosen, Sparziele, einfache Quittungen und ein persönliches Tagebuch. Sprach- und Scan-Funktionen hängen von Gerät und Berechtigungen ab.
+Passt der Kauf ins Budget?
+Vergleichen Sie Sofortzahlung und Ratenkauf. Betrachten Sie die Auswirkungen auf die nächsten Monate und setzen Sie sich ein Sparziel. Spielen Sie verschiedene Möglichkeiten zur Schuldentilgung durch.
 
-SMARTPHONE UND PC
-Mit Pro auf beiden Geräten synchronisieren Sie kompatible Daten zwischen Android und Windows im lokalen Netzwerk, ohne Cloud-Speicher für die Synchronisierung. Die Windows-Version ist separat erhältlich.
+Welche Kosten kommen immer wieder?
+Ein kleines Abo fällt leicht unter den Tisch. Prüfen Sie die Ausgaben des Monats, das Finanzradar und wiederkehrende Kosten. Importieren Sie einen unterstützten Kontoauszug und prüfen Sie die Buchungen vor dem Speichern. (OFX, QFX, CSV, XLSX)
 
-DATENSCHUTZ UND BACKUPS
-Nutzen Sie einen PIN und auf kompatiblen Geräten biometrische Anmeldung. Mit Pro erstellen Sie verschlüsselte Backups. Bewahren Sie den ursprünglichen PIN oder Wiederherstellungscode sicher auf. Audioaufnahmen lassen sich separat exportieren. Die kostenlose Version erlaubt eine Backup-Wiederherstellung pro Installation. Die Pro-Lizenz wird nicht per Backup übertragen.
+Vom Handy zum Computer
+Öffnen Sie die Synchronisierung auf beiden Geräten im selben privaten Netzwerk. Erstellen Sie unter Windows den QR-Code und scannen Sie ihn mit Android. Vergleichen Sie vor der Freigabe alle sechs Ziffern. Halten Sie beide Apps verfügbar und entsperrt. Prüfen Sie nach einem Verbindungsabbruch den Status, bevor Sie einen Eintrag wiederholen.
 
-Beginnen Sie mit den kostenlosen Organisationsfunktionen und entdecken Sie Pro. Die App unterstützt sieben Sprachen sowie die Auswahl von Land und Währung. Sie führt keine Banktransaktionen aus und benötigt für den Dateiimport keine Bankzugangsdaten. Prognosen sind Schätzungen auf Grundlage Ihrer Eingaben und keine Ergebnisgarantie oder professionelle Beratung.
+Vor dem Gerätewechsel
+Erstellen Sie eine Sicherung und bewahren Sie den ursprünglichen Zugangscode auf. Exportieren Sie bei Bedarf die Aufnahmen separat. Stellen Sie zuerst die Daten wieder her und importieren Sie dann die Audiodateien. Die Synchronisierung ersetzt keine Sicherung.
 
-[PF250]
-Referenzversion 2.5.0 — in Vorbereitung. Prüfen Sie die verfügbare Version im jeweiligen Store.
-Übersichtlichere Oberfläche, ereignisgesteuerte Synchronisierung, verbesserte Sicherungen, Sicherheit, Barrierefreiheit und Finanzberechnungen. Vereinfachte Sprachabläufe je nach Kompatibilität.
-Kostenlos auf Android oder Windows starten. Pro ist ein Einmalkauf je Plattform ohne Monatsgebühr – siehe offiziellen Store.
+Planen Sie das Familienbudget, erstellen Sie Aufgaben, Erinnerungen und einfache Belege und machen Sie sich Notizen. Nutzen Sie die Schnelleingabe per Text oder auf kompatiblen Geräten per Sprache. Über ? finden Sie die Hilfe zur aktuellen Ansicht und das PDF-Handbuch.
 
-[PFREF]
-Referenzversion 2.5.0. Prüfen Sie die verfügbare Version im jeweiligen Store.
-Finanzielle Ruhe 2.5.0: Finanzen übersichtlicher und flüssiger organisieren. Ereignisgesteuerte Android–Windows-Synchronisierung, klarere Oberfläche, verbesserte Backups, Sicherheit, Barrierefreiheit und Finanzberechnungen. Weniger Schritte bei Aufnahme und Diktat; Spracheingabe abhängig vom Gerät.
-Kostenlos auf Android oder Windows starten. Pro ist ein Einmalkauf je Plattform ohne Monatsgebühr – siehe offiziellen Store.
+Die App hilft bei der Organisation. Simulationen beruhen auf Ihren Eingaben.
