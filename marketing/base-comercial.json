@@ -191,7 +191,7 @@
     }
   ],
   "regras": [
-    "Todos os recursos estão disponíveis gratuitamente, inclusive backups manuais e automáticos, restaurações ilimitadas e sincronização local. No Android, a compra Pro serve apenas para remover anúncios. No Windows, a edição Pro já vem incluída, sem anúncios nem compra adicional.",
+    "Todos os recursos estão disponíveis gratuitamente, inclusive backups manuais e automáticos, restaurações ilimitadas e sincronização local. No Android, a compra Pro serve apenas para remover anúncios. No Windows, todas as ferramentas são gratuitas, sem anúncios e sem compra adicional.",
     "A doação por Pix é voluntária. Confira o destinatário no seu banco. A instituição financeira processa o pagamento conforme a própria política. Doar não remove anúncios nem libera recursos.",
     "Na mesma rede privada, abra a sincronização nos dois aparelhos. Gere o QR no Windows, leia no Android e compare os seis dígitos antes de autorizar. Mantenha os apps disponíveis e desbloqueados. Se a rede cair, reconecte os dois e confira o estado antes de repetir um lançamento.",
     "Câmera, voz e biometria dependem de hardware e permissões.",
@@ -215,37 +215,37 @@
     "pt": {
       "situacao": "Verifique a versão disponível em cada loja. As telas dos vídeos podem ser de versões anteriores.",
       "novidades": "Na versão 3.0, use todas as ferramentas, faça backups manuais ou automáticos e restaure quantas vezes precisar. Sincronize Android e Windows pela rede local. Melhoramos a conferência dos arquivos e atualizamos a ajuda e o manual em PDF.",
-      "acesso": "Todos os recursos estão disponíveis gratuitamente, inclusive backups manuais e automáticos, restaurações ilimitadas e sincronização local. No Android, a compra Pro serve apenas para remover anúncios. No Windows, a edição Pro já vem incluída, sem anúncios nem compra adicional."
+      "acesso": "Todos os recursos estão disponíveis gratuitamente, inclusive backups manuais e automáticos, restaurações ilimitadas e sincronização local. No Android, a compra Pro serve apenas para remover anúncios. No Windows, todas as ferramentas são gratuitas, sem anúncios e sem compra adicional."
     },
     "en": {
       "situacao": "Check the version available in each store. Videos may show earlier versions.",
       "novidades": "In 3.0, use every tool, make manual or automatic backups and restore as often as needed. Sync Android and Windows on your local network. We improved file checks and updated help and the PDF manual.",
-      "acesso": "All features are free to use, including manual and automatic backups, unlimited restores and local sync. On Android, Pro only removes ads. Windows includes Pro with no ads or extra purchase."
+      "acesso": "All features are free to use, including manual and automatic backups, unlimited restores and local sync. On Android, Pro only removes ads. On Windows, all tools are free, with no ads or additional purchase."
     },
     "es": {
       "situacao": "Consulta la versión disponible en cada tienda. Los videos pueden mostrar versiones anteriores.",
       "novidades": "En la versión 3.0 puedes usar todas las herramientas, crear copias manuales o automáticas y restaurarlas cuantas veces necesites. Sincroniza Android y Windows en la red local. Mejoramos la verificación de archivos, la ayuda y el manual en PDF.",
-      "acesso": "Todas las funciones son gratuitas, incluidas las copias manuales y automáticas, las restauraciones ilimitadas y la sincronización local. En Android, Pro solo quita los anuncios. Windows incluye Pro sin anuncios ni compras adicionales."
+      "acesso": "Todas las funciones son gratuitas, incluidas las copias manuales y automáticas, las restauraciones ilimitadas y la sincronización local. En Android, Pro solo quita los anuncios. En Windows, todas las herramientas son gratuitas, sin anuncios ni compras adicionales."
     },
     "fr": {
       "situacao": "Vérifiez la version disponible dans chaque boutique. Les vidéos peuvent montrer des versions antérieures.",
       "novidades": "Avec la version 3.0, utilisez tous les outils, créez des sauvegardes manuelles ou automatiques et restaurez-les à volonté. Synchronisez Android et Windows sur le réseau local. La vérification des fichiers, l’aide et le manuel PDF ont été améliorés.",
-      "acesso": "Toutes les fonctions sont gratuites, y compris les sauvegardes manuelles et automatiques, les restaurations illimitées et la synchronisation locale. Sous Android, Pro supprime uniquement la publicité. Windows inclut Pro sans publicité ni achat supplémentaire."
+      "acesso": "Toutes les fonctions sont gratuites, y compris les sauvegardes manuelles et automatiques, les restaurations illimitées et la synchronisation locale. Sous Android, Pro supprime uniquement la publicité. Sous Windows, tous les outils sont gratuits, sans publicité ni achat supplémentaire."
     },
     "de": {
       "situacao": "Prüfen Sie die verfügbare Version im jeweiligen Store. Videos können frühere Versionen zeigen.",
       "novidades": "Mit Version 3.0 nutzen Sie alle Werkzeuge, sichern Daten manuell oder automatisch und stellen sie beliebig oft wieder her. Synchronisieren Sie Android und Windows im lokalen Netz. Dateiprüfung, Hilfe und PDF-Handbuch wurden verbessert.",
-      "acesso": "Alle Funktionen sind kostenlos, auch manuelle und automatische Sicherungen, unbegrenzte Wiederherstellungen und lokale Synchronisierung. Unter Android entfernt Pro nur die Werbung. Unter Windows ist Pro ohne Werbung und Zusatzkauf enthalten."
+      "acesso": "Alle Funktionen sind kostenlos, auch manuelle und automatische Sicherungen, unbegrenzte Wiederherstellungen und lokale Synchronisierung. Unter Android entfernt Pro nur die Werbung. Unter Windows sind alle Funktionen kostenlos, ohne Werbung oder Zusatzkauf."
     },
     "id": {
       "situacao": "Periksa versi di setiap toko. Video mungkin menampilkan versi terdahulu.",
       "novidades": "Di versi 3.0, gunakan semua fitur, buat cadangan manual atau otomatis dan pulihkan sesering yang diperlukan. Sinkronkan Android dan Windows melalui jaringan lokal. Pemeriksaan berkas, bantuan dan panduan PDF telah diperbarui.",
-      "acesso": "Semua fitur gratis, termasuk pencadangan manual dan otomatis, pemulihan tanpa batas dan sinkronisasi lokal. Di Android, Pro hanya menghapus iklan. Di Windows, Pro sudah termasuk tanpa iklan atau pembelian tambahan."
+      "acesso": "Semua fitur gratis, termasuk pencadangan manual dan otomatis, pemulihan tanpa batas dan sinkronisasi lokal. Di Android, Pro hanya menghapus iklan. Di Windows, semua fitur gratis, tanpa iklan atau pembelian tambahan."
     },
     "it": {
       "situacao": "Verifica la versione disponibile in ciascuno store. I video possono mostrare versioni precedenti.",
       "novidades": "Con la versione 3.0 usa tutti gli strumenti, crea backup manuali o automatici e ripristinali quando vuoi. Sincronizza Android e Windows sulla rete locale. Abbiamo migliorato la verifica dei file, la guida e il manuale PDF.",
-      "acesso": "Tutte le funzioni sono gratuite, compresi i backup manuali e automatici, i ripristini illimitati e la sincronizzazione locale. Su Android, Pro rimuove solo gli annunci. Windows include Pro senza annunci o acquisti aggiuntivi."
+      "acesso": "Tutte le funzioni sono gratuite, compresi i backup manuali e automatici, i ripristini illimitati e la sincronizzazione locale. Su Android, Pro rimuove solo gli annunci. Su Windows, tutti gli strumenti sono gratuiti, senza annunci né acquisti aggiuntivi."
     }
   }
 }
